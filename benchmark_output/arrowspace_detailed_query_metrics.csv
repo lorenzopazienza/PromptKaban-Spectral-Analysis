@@ -1,0 +1,641 @@
+embedding,query_id,query_text,ndcg_taumode_vs_cosine,tail_to_head_ratio_taumode,tail_cv_taumode,tail_decay_rate_taumode,tolerant_recall_taumode,ndcg_hybrid_vs_cosine,tail_to_head_ratio_hybrid,tail_cv_hybrid,tail_decay_rate_hybrid,tolerant_recall_hybrid
+nomic_compact_256,1,"I'm having trouble getting my team to adopt the new CRM software, looking for change management tips.",0.479496,0.979583,0.007809,0.000990,1.000000,0.905358,0.974669,0.010397,0.001021,1.000000
+nomic_compact_256,2,What's the best way to gently tell a client their budget is completely unrealistic?,0.811277,0.980225,0.005722,0.000807,1.000000,0.901776,0.971917,0.010675,0.001214,1.000000
+nomic_compact_256,3,Our churn rate spiked last month and I need a framework to investigate why.,0.781024,0.954745,0.006146,0.001034,1.000000,0.834947,0.952536,0.021483,0.001988,1.000000
+nomic_compact_256,4,Looking for ways to improve employee retention without just throwing money at the problem.,0.775445,0.971912,0.009138,0.001251,1.000000,0.903519,0.942771,0.012333,0.001473,1.000000
+nomic_compact_256,5,I need help mediating a conflict between two senior engineers who strongly disagree on the system architecture.,0.990869,0.981098,0.004405,0.000576,1.000000,0.979316,0.964682,0.007949,0.000887,1.000000
+nomic_compact_256,6,"How can I pitch a high-risk, high-reward marketing campaign to a conservative board of directors?",1.000000,0.984201,0.005911,0.000700,1.000000,0.941422,0.971369,0.011028,0.001125,1.000000
+nomic_compact_256,7,"My startup is running out of runway, what are the immediate steps I should take?",0.224244,0.991475,0.003030,0.000356,1.000000,0.842309,0.977131,0.006165,0.000654,1.000000
+nomic_compact_256,8,"I want to transition from a technical contributor to an engineering manager, what skills am I missing?",0.935635,0.985689,0.004224,0.000513,1.000000,0.906121,0.975414,0.008480,0.000854,1.000000
+nomic_compact_256,9,We need to re-engage dormant users who haven't logged in for over six months.,0.989546,0.972830,0.008476,0.001217,1.000000,0.964617,0.955223,0.016843,0.002054,1.000000
+nomic_compact_256,10,Help me figure out why our recent product launch didn't generate the buzz we expected.,0.988198,0.965242,0.007539,0.001166,1.000000,0.964442,0.940264,0.015950,0.002061,1.000000
+nomic_compact_256,11,Is it legal for my landlord to keep my deposit for normal wear and tear in New York?,0.860490,0.970414,0.008160,0.001010,1.000000,0.973914,0.941039,0.015895,0.001868,1.000000
+nomic_compact_256,12,"My React app is super laggy on mobile, what am I doing wrong?",0.999954,0.967052,0.009326,0.001430,1.000000,0.991087,0.937960,0.017697,0.002336,1.000000
+nomic_compact_256,13,Can someone explain Docker to me like I'm 5?,0.884578,0.968545,0.009956,0.001524,1.000000,0.952530,0.945563,0.014630,0.001578,1.000000
+nomic_compact_256,14,"I totally bombed my interview, how do I write a follow-up email that doesn't sound desperate?",0.942683,0.984046,0.007551,0.000900,1.000000,0.872595,0.974522,0.006772,0.000781,1.000000
+nomic_compact_256,15,Why does my Wi-Fi keep dropping only when I'm on Zoom calls?,0.921539,0.993749,0.002288,0.000273,1.000000,0.981064,0.983886,0.004945,0.000484,1.000000
+nomic_compact_256,16,Is there a quick way to clean up this messy Excel file without doing it manually?,0.946558,0.960845,0.010933,0.001394,1.000000,0.974791,0.937449,0.021405,0.002546,1.000000
+nomic_compact_256,17,What happens if I accidentally put regular gas in a premium car?,0.998432,0.983440,0.005523,0.000678,1.000000,0.946909,0.969008,0.011399,0.001171,1.000000
+nomic_compact_256,18,"I think my coworker is stealing my ideas, how do I bring this up to HR?",1.000000,0.986317,0.003305,0.000395,1.000000,0.820024,0.972830,0.007376,0.000711,1.000000
+nomic_compact_256,19,How do I fix a leaky faucet in my kitchen without calling a plumber?,0.835066,0.979708,0.006444,0.000873,1.000000,0.964862,0.944103,0.012348,0.001366,1.000000
+nomic_compact_256,20,"My dog keeps eating grass and throwing up, should I be worried?",0.591766,0.988015,0.005435,0.000567,1.000000,0.841863,0.968817,0.007068,0.000811,1.000000
+nomic_compact_256,21,Configuring BGP routing policies for multi-homed AS with unequal bandwidth links.,0.763529,0.988243,0.003207,0.000436,1.000000,0.946792,0.970906,0.004771,0.000484,1.000000
+nomic_compact_256,22,Optimizing garbage collection pauses in Java 17 using ZGC for low-latency trading applications.,0.999808,0.987329,0.003466,0.000461,1.000000,0.980848,0.975751,0.006597,0.000774,1.000000
+nomic_compact_256,23,Implementing a custom loss function in PyTorch for highly imbalanced multi-class image segmentation.,1.000000,0.986956,0.002108,0.000293,1.000000,0.818149,0.975358,0.004138,0.000427,1.000000
+nomic_compact_256,24,Troubleshooting 502 Bad Gateway errors in Kubernetes NGINX Ingress Controller behind an AWS ALB.,0.821672,0.959519,0.010667,0.001373,1.000000,0.825842,0.925869,0.016364,0.001818,0.960000
+nomic_compact_256,25,Calculating the aerodynamic drag coefficient using OpenFOAM for a simplified Formula SAE car.,0.887348,0.981310,0.004992,0.000666,1.000000,0.914859,0.969672,0.011351,0.001271,1.000000
+nomic_compact_256,26,Resolving dependency conflicts between React 18 concurrent mode and legacy Redux middleware.,0.992534,0.978703,0.005763,0.000731,1.000000,0.980127,0.957754,0.011859,0.001504,1.000000
+nomic_compact_256,27,Using WebGL shaders to implement physically based rendering (PBR) materials.,0.972266,0.984970,0.004168,0.000584,1.000000,0.985351,0.973486,0.007535,0.000887,1.000000
+nomic_compact_256,28,Designing a microstrip patch antenna for 2.4 GHz using HFSS.,0.272594,0.992690,0.003147,0.000392,1.000000,0.981464,0.977444,0.005763,0.000746,1.000000
+nomic_compact_256,29,Mitigating SSRF vulnerabilities in a Node.js microservice handling user-provided webhooks.,0.989359,0.986130,0.003926,0.000486,1.000000,0.986069,0.974829,0.008296,0.000846,1.000000
+nomic_compact_256,30,Configuring a reverse proxy to handle WebSocket connections with mutual TLS authentication.,0.870078,0.964668,0.005745,0.000838,1.000000,0.982882,0.937664,0.013876,0.001343,1.000000
+nomic_compact_256,31,Write a python script to scrape product titles and prices from a Shopify store.,1.000000,0.986040,0.003803,0.000466,1.000000,0.684822,0.980965,0.004591,0.000539,1.000000
+nomic_compact_256,32,Draft a cold outreach LinkedIn message for a SaaS product targeting HR directors.,0.774880,0.969935,0.008809,0.001318,1.000000,0.855546,0.973757,0.009366,0.001327,1.000000
+nomic_compact_256,33,Generate a 30-day social media content calendar for a local coffee shop.,0.990302,0.966964,0.015605,0.001575,1.000000,0.996115,0.942722,0.029335,0.002713,1.000000
+nomic_compact_256,34,Create a standard operating procedure (SOP) for onboarding new freelance writers.,0.964135,0.988680,0.004066,0.000525,1.000000,0.906736,0.976232,0.006013,0.000703,1.000000
+nomic_compact_256,35,Write a comprehensive prompt to get an AI to act as a rigorous technical interviewer.,0.999435,0.988956,0.002972,0.000410,1.000000,0.993882,0.980095,0.005443,0.000680,1.000000
+nomic_compact_256,36,Develop a workout plan for a beginner training for a 5k with bad knees.,0.742417,0.979876,0.005419,0.000757,1.000000,0.925534,0.946350,0.008944,0.001049,1.000000
+nomic_compact_256,37,Outline a five-slide pitch deck for a pre-seed AI health-tech startup.,0.839836,0.953521,0.008351,0.001092,1.000000,0.858556,0.952525,0.016053,0.001958,1.000000
+nomic_compact_256,38,Write a bash script that backs up a PostgreSQL database and uploads it to an S3 bucket daily.,0.857124,0.980555,0.007067,0.000898,1.000000,0.911758,0.963269,0.012692,0.001434,1.000000
+nomic_compact_256,39,Create a template for a weekly one-on-one meeting agenda between a manager and a direct report.,0.927157,0.978777,0.006811,0.000965,1.000000,0.967846,0.973992,0.013092,0.001552,1.000000
+nomic_compact_256,40,Generate a list of 20 creative name ideas for a plant-based dog food brand.,1.000000,0.987354,0.003932,0.000564,1.000000,1.000000,0.976434,0.007261,0.000918,1.000000
+nomic_compact_512,1,"I'm having trouble getting my team to adopt the new CRM software, looking for change management tips.",0.812020,0.964911,0.007521,0.001211,1.000000,0.877858,0.948704,0.014675,0.001435,1.000000
+nomic_compact_512,2,What's the best way to gently tell a client their budget is completely unrealistic?,0.841243,0.987096,0.003819,0.000522,1.000000,0.974970,0.960812,0.006687,0.000852,1.000000
+nomic_compact_512,3,Our churn rate spiked last month and I need a framework to investigate why.,1.000000,0.976963,0.006333,0.000742,1.000000,0.846620,0.949327,0.015113,0.001565,1.000000
+nomic_compact_512,4,Looking for ways to improve employee retention without just throwing money at the problem.,0.784425,0.977896,0.008459,0.001182,1.000000,0.969625,0.964246,0.016988,0.001836,1.000000
+nomic_compact_512,5,I need help mediating a conflict between two senior engineers who strongly disagree on the system architecture.,0.244651,0.980472,0.004663,0.000624,1.000000,0.872898,0.976441,0.010019,0.001004,1.000000
+nomic_compact_512,6,"How can I pitch a high-risk, high-reward marketing campaign to a conservative board of directors?",0.991740,0.975252,0.008116,0.001001,1.000000,0.959236,0.957235,0.013315,0.001233,1.000000
+nomic_compact_512,7,"My startup is running out of runway, what are the immediate steps I should take?",0.749230,0.985897,0.003823,0.000500,1.000000,0.899700,0.978587,0.006833,0.000671,1.000000
+nomic_compact_512,8,"I want to transition from a technical contributor to an engineering manager, what skills am I missing?",0.857881,0.980494,0.004708,0.000603,1.000000,0.927681,0.962292,0.011710,0.001147,1.000000
+nomic_compact_512,9,We need to re-engage dormant users who haven't logged in for over six months.,0.763489,0.964506,0.005386,0.000841,1.000000,0.904496,0.957069,0.015635,0.001651,1.000000
+nomic_compact_512,10,Help me figure out why our recent product launch didn't generate the buzz we expected.,0.990746,0.954967,0.008231,0.001227,1.000000,0.902162,0.930328,0.016522,0.001619,1.000000
+nomic_compact_512,11,Is it legal for my landlord to keep my deposit for normal wear and tear in New York?,0.846357,0.963659,0.004842,0.000606,1.000000,0.944377,0.934855,0.011735,0.001388,1.000000
+nomic_compact_512,12,"My React app is super laggy on mobile, what am I doing wrong?",0.875944,0.964196,0.010853,0.001598,1.000000,0.972324,0.932805,0.022918,0.002297,1.000000
+nomic_compact_512,13,Can someone explain Docker to me like I'm 5?,0.869730,0.949653,0.017752,0.002376,1.000000,0.908368,0.932771,0.020278,0.002258,1.000000
+nomic_compact_512,14,"I totally bombed my interview, how do I write a follow-up email that doesn't sound desperate?",0.637428,0.978677,0.004797,0.000675,1.000000,0.716206,0.974980,0.009969,0.001076,1.000000
+nomic_compact_512,15,Why does my Wi-Fi keep dropping only when I'm on Zoom calls?,0.509577,0.978084,0.006431,0.000905,1.000000,0.818024,0.961225,0.012614,0.001388,1.000000
+nomic_compact_512,16,Is there a quick way to clean up this messy Excel file without doing it manually?,0.871833,0.970375,0.008151,0.001044,1.000000,0.974472,0.925911,0.021068,0.002636,1.000000
+nomic_compact_512,17,What happens if I accidentally put regular gas in a premium car?,0.922018,0.978632,0.004075,0.000414,1.000000,0.935109,0.958163,0.008861,0.000829,1.000000
+nomic_compact_512,18,"I think my coworker is stealing my ideas, how do I bring this up to HR?",0.660988,0.983037,0.003274,0.000414,1.000000,0.881061,0.975726,0.007969,0.000825,1.000000
+nomic_compact_512,19,How do I fix a leaky faucet in my kitchen without calling a plumber?,0.780420,0.980835,0.006202,0.000841,1.000000,0.943777,0.953177,0.011756,0.001269,1.000000
+nomic_compact_512,20,"My dog keeps eating grass and throwing up, should I be worried?",0.436078,0.983176,0.004488,0.000472,1.000000,0.654939,0.974137,0.006664,0.000662,1.000000
+nomic_compact_512,21,Configuring BGP routing policies for multi-homed AS with unequal bandwidth links.,0.823203,0.986496,0.004647,0.000626,1.000000,0.839396,0.977930,0.009300,0.000883,1.000000
+nomic_compact_512,22,Optimizing garbage collection pauses in Java 17 using ZGC for low-latency trading applications.,0.278477,0.984228,0.007347,0.000883,1.000000,0.465329,0.981214,0.010587,0.001009,1.000000
+nomic_compact_512,23,Implementing a custom loss function in PyTorch for highly imbalanced multi-class image segmentation.,0.878869,0.982248,0.005912,0.000645,1.000000,0.761071,0.969431,0.010519,0.000993,1.000000
+nomic_compact_512,24,Troubleshooting 502 Bad Gateway errors in Kubernetes NGINX Ingress Controller behind an AWS ALB.,0.915908,0.974719,0.009745,0.001046,1.000000,0.944564,0.913902,0.017903,0.002051,1.000000
+nomic_compact_512,25,Calculating the aerodynamic drag coefficient using OpenFOAM for a simplified Formula SAE car.,0.498096,0.988494,0.005346,0.000597,1.000000,0.871263,0.986421,0.007044,0.000702,1.000000
+nomic_compact_512,26,Resolving dependency conflicts between React 18 concurrent mode and legacy Redux middleware.,0.795123,0.980564,0.007052,0.000856,1.000000,0.946930,0.964035,0.015233,0.001518,1.000000
+nomic_compact_512,27,Using WebGL shaders to implement physically based rendering (PBR) materials.,0.475891,0.985464,0.004627,0.000686,1.000000,0.760666,0.977660,0.007136,0.000917,1.000000
+nomic_compact_512,28,Designing a microstrip patch antenna for 2.4 GHz using HFSS.,0.000000,0.988956,0.003554,0.000392,1.000000,0.825002,0.973937,0.006224,0.000614,1.000000
+nomic_compact_512,29,Mitigating SSRF vulnerabilities in a Node.js microservice handling user-provided webhooks.,0.783013,0.976369,0.006798,0.001008,1.000000,0.930591,0.966606,0.010434,0.001125,1.000000
+nomic_compact_512,30,Configuring a reverse proxy to handle WebSocket connections with mutual TLS authentication.,0.951432,0.969587,0.008002,0.001220,1.000000,0.965492,0.935241,0.013671,0.001428,1.000000
+nomic_compact_512,31,Write a python script to scrape product titles and prices from a Shopify store.,0.843611,0.983130,0.004006,0.000577,1.000000,0.953118,0.967293,0.010057,0.001189,1.000000
+nomic_compact_512,32,Draft a cold outreach LinkedIn message for a SaaS product targeting HR directors.,0.757681,0.976290,0.008598,0.001069,1.000000,0.909285,0.978830,0.010415,0.001325,1.000000
+nomic_compact_512,33,Generate a 30-day social media content calendar for a local coffee shop.,0.998082,0.954009,0.022641,0.002514,1.000000,0.990149,0.920822,0.041094,0.003919,1.000000
+nomic_compact_512,34,Create a standard operating procedure (SOP) for onboarding new freelance writers.,0.892234,0.985643,0.004650,0.000618,1.000000,0.943237,0.966455,0.008586,0.001017,1.000000
+nomic_compact_512,35,Write a comprehensive prompt to get an AI to act as a rigorous technical interviewer.,0.932034,0.979143,0.004251,0.000635,1.000000,0.882638,0.974525,0.007993,0.001107,1.000000
+nomic_compact_512,36,Develop a workout plan for a beginner training for a 5k with bad knees.,0.786238,0.980557,0.004761,0.000727,1.000000,0.943214,0.944739,0.007688,0.000938,1.000000
+nomic_compact_512,37,Outline a five-slide pitch deck for a pre-seed AI health-tech startup.,0.717765,0.958814,0.007052,0.001142,1.000000,0.849952,0.944166,0.020453,0.002338,1.000000
+nomic_compact_512,38,Write a bash script that backs up a PostgreSQL database and uploads it to an S3 bucket daily.,0.600462,0.973501,0.007646,0.001002,1.000000,0.946476,0.957861,0.019007,0.002175,1.000000
+nomic_compact_512,39,Create a template for a weekly one-on-one meeting agenda between a manager and a direct report.,0.900536,0.981558,0.005611,0.000864,1.000000,0.962555,0.956660,0.011097,0.001637,1.000000
+nomic_compact_512,40,Generate a list of 20 creative name ideas for a plant-based dog food brand.,1.000000,0.980251,0.006040,0.000674,1.000000,0.552902,0.974885,0.005369,0.000767,1.000000
+nomic_compact_768,1,"I'm having trouble getting my team to adopt the new CRM software, looking for change management tips.",0.923636,0.981050,0.008098,0.000969,1.000000,0.966581,0.962310,0.013263,0.001566,1.000000
+nomic_compact_768,2,What's the best way to gently tell a client their budget is completely unrealistic?,1.000000,0.911052,0.029263,0.002942,1.000000,1.000000,0.916207,0.017552,0.001667,0.080000
+nomic_compact_768,3,Our churn rate spiked last month and I need a framework to investigate why.,0.983539,0.973023,0.013842,0.001573,1.000000,0.971359,0.955612,0.023194,0.002440,1.000000
+nomic_compact_768,4,Looking for ways to improve employee retention without just throwing money at the problem.,0.999830,0.969338,0.006133,0.000919,1.000000,0.999830,0.943981,0.011502,0.001575,1.000000
+nomic_compact_768,5,I need help mediating a conflict between two senior engineers who strongly disagree on the system architecture.,0.999365,0.988651,0.003340,0.000411,1.000000,0.953627,0.978312,0.006627,0.000660,1.000000
+nomic_compact_768,6,"How can I pitch a high-risk, high-reward marketing campaign to a conservative board of directors?",0.991984,0.986993,0.003846,0.000501,1.000000,0.997553,0.974854,0.008191,0.000877,1.000000
+nomic_compact_768,7,"My startup is running out of runway, what are the immediate steps I should take?",0.000000,0.928952,0.032180,0.003058,1.000000,0.364626,0.949978,0.018307,0.001681,0.120000
+nomic_compact_768,8,"I want to transition from a technical contributor to an engineering manager, what skills am I missing?",0.000000,0.935739,0.025470,0.002479,1.000000,0.315465,0.934005,0.011579,0.001110,0.160000
+nomic_compact_768,9,We need to re-engage dormant users who haven't logged in for over six months.,0.000000,0.924232,0.020784,0.002632,0.960000,0.430677,0.925211,0.016931,0.001930,0.040000
+nomic_compact_768,10,Help me figure out why our recent product launch didn't generate the buzz we expected.,0.992772,0.973234,0.007623,0.001075,1.000000,0.963359,0.953200,0.012396,0.001506,1.000000
+nomic_compact_768,11,Is it legal for my landlord to keep my deposit for normal wear and tear in New York?,0.956811,0.979264,0.005953,0.000696,1.000000,0.989795,0.945059,0.013227,0.001303,1.000000
+nomic_compact_768,12,"My React app is super laggy on mobile, what am I doing wrong?",0.000000,0.913658,0.025650,0.002441,1.000000,0.873392,0.943144,0.019381,0.001786,0.120000
+nomic_compact_768,13,Can someone explain Docker to me like I'm 5?,0.986015,0.972566,0.007880,0.001035,1.000000,0.975307,0.948877,0.015473,0.002049,1.000000
+nomic_compact_768,14,"I totally bombed my interview, how do I write a follow-up email that doesn't sound desperate?",0.000000,0.918136,0.030356,0.003569,0.480000,0.278943,0.939597,0.018175,0.001708,0.040000
+nomic_compact_768,15,Why does my Wi-Fi keep dropping only when I'm on Zoom calls?,0.998935,0.984009,0.005379,0.000614,1.000000,0.986434,0.968946,0.010252,0.000973,1.000000
+nomic_compact_768,16,Is there a quick way to clean up this messy Excel file without doing it manually?,0.270787,0.926023,0.028816,0.002555,1.000000,0.754343,0.914723,0.033322,0.002907,0.400000
+nomic_compact_768,17,What happens if I accidentally put regular gas in a premium car?,0.995605,0.985976,0.004366,0.000520,1.000000,0.971761,0.973776,0.008444,0.000849,1.000000
+nomic_compact_768,18,"I think my coworker is stealing my ideas, how do I bring this up to HR?",0.000000,0.928894,0.032374,0.003520,1.000000,0.000000,0.952431,0.018151,0.001484,0.400000
+nomic_compact_768,19,How do I fix a leaky faucet in my kitchen without calling a plumber?,0.000000,0.910245,0.030556,0.003069,1.000000,0.000000,0.946830,0.018943,0.001808,0.560000
+nomic_compact_768,20,"My dog keeps eating grass and throwing up, should I be worried?",0.999857,0.985887,0.002939,0.000345,1.000000,1.000000,0.971169,0.006081,0.000590,1.000000
+nomic_compact_768,21,Configuring BGP routing policies for multi-homed AS with unequal bandwidth links.,0.000000,0.910320,0.026618,0.002465,1.000000,0.224244,0.932855,0.018203,0.001789,0.240000
+nomic_compact_768,22,Optimizing garbage collection pauses in Java 17 using ZGC for low-latency trading applications.,0.999321,0.990351,0.002699,0.000452,1.000000,0.963557,0.975892,0.004963,0.000711,1.000000
+nomic_compact_768,23,Implementing a custom loss function in PyTorch for highly imbalanced multi-class image segmentation.,0.949618,0.982203,0.005308,0.000720,1.000000,0.947035,0.963049,0.010084,0.001086,1.000000
+nomic_compact_768,24,Troubleshooting 502 Bad Gateway errors in Kubernetes NGINX Ingress Controller behind an AWS ALB.,0.980530,0.976944,0.005284,0.000639,1.000000,0.974069,0.940060,0.016367,0.001807,1.000000
+nomic_compact_768,25,Calculating the aerodynamic drag coefficient using OpenFOAM for a simplified Formula SAE car.,0.218104,0.911579,0.029634,0.003159,1.000000,0.630930,0.929959,0.019824,0.002021,0.280000
+nomic_compact_768,26,Resolving dependency conflicts between React 18 concurrent mode and legacy Redux middleware.,0.000000,0.914835,0.028442,0.002961,1.000000,0.373174,0.945345,0.019574,0.001769,0.200000
+nomic_compact_768,27,Using WebGL shaders to implement physically based rendering (PBR) materials.,0.999846,0.984675,0.004139,0.000552,1.000000,0.981475,0.970967,0.007593,0.000945,1.000000
+nomic_compact_768,28,Designing a microstrip patch antenna for 2.4 GHz using HFSS.,1.000000,0.986364,0.003905,0.000520,1.000000,0.982036,0.969752,0.007255,0.000812,1.000000
+nomic_compact_768,29,Mitigating SSRF vulnerabilities in a Node.js microservice handling user-provided webhooks.,0.000000,0.899411,0.025941,0.002531,1.000000,0.630930,0.927956,0.021679,0.001895,0.080000
+nomic_compact_768,30,Configuring a reverse proxy to handle WebSocket connections with mutual TLS authentication.,0.000000,0.903403,0.029918,0.003192,1.000000,0.543250,0.909265,0.022673,0.002294,0.280000
+nomic_compact_768,31,Write a python script to scrape product titles and prices from a Shopify store.,0.000000,0.919454,0.028852,0.002953,0.880000,0.585649,0.946859,0.021031,0.001813,0.120000
+nomic_compact_768,32,Draft a cold outreach LinkedIn message for a SaaS product targeting HR directors.,0.000000,0.929713,0.027774,0.002827,0.040000,0.659424,0.929116,0.014568,0.001449,0.160000
+nomic_compact_768,33,Generate a 30-day social media content calendar for a local coffee shop.,1.000000,0.967930,0.013915,0.001520,1.000000,0.999468,0.942458,0.025258,0.002579,1.000000
+nomic_compact_768,34,Create a standard operating procedure (SOP) for onboarding new freelance writers.,0.000000,0.964673,0.014937,0.001768,1.000000,0.278943,0.961399,0.014871,0.001555,0.400000
+nomic_compact_768,35,Write a comprehensive prompt to get an AI to act as a rigorous technical interviewer.,1.000000,0.989493,0.003555,0.000505,1.000000,0.985196,0.980974,0.006096,0.000759,1.000000
+nomic_compact_768,36,Develop a workout plan for a beginner training for a 5k with bad knees.,0.975522,0.967417,0.003607,0.000557,1.000000,0.984554,0.940788,0.008259,0.000973,1.000000
+nomic_compact_768,37,Outline a five-slide pitch deck for a pre-seed AI health-tech startup.,0.991368,0.972296,0.011638,0.001583,1.000000,0.888446,0.959473,0.012649,0.001454,1.000000
+nomic_compact_768,38,Write a bash script that backs up a PostgreSQL database and uploads it to an S3 bucket daily.,0.901078,0.981358,0.004059,0.000597,1.000000,0.970805,0.933578,0.010540,0.001342,1.000000
+nomic_compact_768,39,Create a template for a weekly one-on-one meeting agenda between a manager and a direct report.,0.000000,0.925153,0.026228,0.003366,0.320000,0.268527,0.947487,0.012304,0.001473,0.080000
+nomic_compact_768,40,Generate a list of 20 creative name ideas for a plant-based dog food brand.,0.988299,0.988630,0.004540,0.000635,1.000000,0.999466,0.978954,0.009017,0.001076,1.000000
+nomic_full_256,1,"I'm having trouble getting my team to adopt the new CRM software, looking for change management tips.",0.909692,0.973267,0.007921,0.001188,1.000000,0.948752,0.955548,0.010532,0.001562,1.000000
+nomic_full_256,2,What's the best way to gently tell a client their budget is completely unrealistic?,0.896328,0.975890,0.005178,0.000681,1.000000,0.931763,0.956309,0.012878,0.001615,1.000000
+nomic_full_256,3,Our churn rate spiked last month and I need a framework to investigate why.,0.873399,0.958936,0.007137,0.001083,1.000000,0.827219,0.934960,0.019489,0.001974,1.000000
+nomic_full_256,4,Looking for ways to improve employee retention without just throwing money at the problem.,0.867863,0.950829,0.007153,0.000989,1.000000,0.955909,0.921878,0.020586,0.002978,1.000000
+nomic_full_256,5,I need help mediating a conflict between two senior engineers who strongly disagree on the system architecture.,0.989817,0.978996,0.004702,0.000531,1.000000,0.955307,0.952079,0.008356,0.000888,1.000000
+nomic_full_256,6,"How can I pitch a high-risk, high-reward marketing campaign to a conservative board of directors?",1.000000,0.982408,0.003647,0.000571,1.000000,0.929131,0.967979,0.006301,0.000853,1.000000
+nomic_full_256,7,"My startup is running out of runway, what are the immediate steps I should take?",0.796965,0.978464,0.005869,0.000817,1.000000,0.835587,0.975953,0.009788,0.001108,1.000000
+nomic_full_256,8,"I want to transition from a technical contributor to an engineering manager, what skills am I missing?",0.930425,0.985305,0.004208,0.000556,1.000000,0.927184,0.974471,0.008592,0.000899,1.000000
+nomic_full_256,9,We need to re-engage dormant users who haven't logged in for over six months.,0.988716,0.975928,0.006059,0.000808,1.000000,0.908780,0.960191,0.013139,0.001347,1.000000
+nomic_full_256,10,Help me figure out why our recent product launch didn't generate the buzz we expected.,0.995080,0.970740,0.006636,0.000904,1.000000,0.939447,0.947556,0.012775,0.001484,1.000000
+nomic_full_256,11,Is it legal for my landlord to keep my deposit for normal wear and tear in New York?,0.921629,0.964708,0.007802,0.001229,1.000000,0.969387,0.937041,0.014927,0.001824,1.000000
+nomic_full_256,12,"My React app is super laggy on mobile, what am I doing wrong?",0.978540,0.965675,0.009717,0.001442,1.000000,0.997526,0.936984,0.020736,0.002457,1.000000
+nomic_full_256,13,Can someone explain Docker to me like I'm 5?,0.514049,0.974236,0.011349,0.001623,1.000000,0.914444,0.947684,0.014945,0.002457,1.000000
+nomic_full_256,14,"I totally bombed my interview, how do I write a follow-up email that doesn't sound desperate?",0.742279,0.982972,0.008070,0.001000,1.000000,0.916474,0.968297,0.008756,0.001069,1.000000
+nomic_full_256,15,Why does my Wi-Fi keep dropping only when I'm on Zoom calls?,0.894129,0.988825,0.002877,0.000369,1.000000,0.966463,0.975347,0.006035,0.000660,1.000000
+nomic_full_256,16,Is there a quick way to clean up this messy Excel file without doing it manually?,0.938257,0.964031,0.015991,0.001811,1.000000,0.936484,0.947260,0.023658,0.002743,1.000000
+nomic_full_256,17,What happens if I accidentally put regular gas in a premium car?,0.998477,0.987934,0.004554,0.000552,1.000000,0.930595,0.977912,0.008921,0.000866,1.000000
+nomic_full_256,18,"I think my coworker is stealing my ideas, how do I bring this up to HR?",0.333333,0.983705,0.004991,0.000647,1.000000,0.475023,0.977801,0.007194,0.000775,1.000000
+nomic_full_256,19,How do I fix a leaky faucet in my kitchen without calling a plumber?,0.331811,0.990782,0.003721,0.000440,1.000000,0.948112,0.961334,0.009129,0.000852,1.000000
+nomic_full_256,20,"My dog keeps eating grass and throwing up, should I be worried?",0.641484,0.984989,0.004110,0.000541,1.000000,0.883015,0.970136,0.006703,0.000862,1.000000
+nomic_full_256,21,Configuring BGP routing policies for multi-homed AS with unequal bandwidth links.,0.825727,0.981682,0.004967,0.000647,1.000000,0.943476,0.966526,0.007788,0.000944,1.000000
+nomic_full_256,22,Optimizing garbage collection pauses in Java 17 using ZGC for low-latency trading applications.,0.999863,0.989286,0.003485,0.000368,1.000000,0.986683,0.980214,0.006737,0.000630,1.000000
+nomic_full_256,23,Implementing a custom loss function in PyTorch for highly imbalanced multi-class image segmentation.,0.997507,0.986375,0.003254,0.000411,1.000000,0.902933,0.969513,0.006315,0.000619,1.000000
+nomic_full_256,24,Troubleshooting 502 Bad Gateway errors in Kubernetes NGINX Ingress Controller behind an AWS ALB.,0.315465,0.970608,0.009217,0.001265,1.000000,0.854991,0.959988,0.014138,0.001329,0.960000
+nomic_full_256,25,Calculating the aerodynamic drag coefficient using OpenFOAM for a simplified Formula SAE car.,1.000000,0.984791,0.004804,0.000624,1.000000,0.861277,0.973889,0.007460,0.000888,1.000000
+nomic_full_256,26,Resolving dependency conflicts between React 18 concurrent mode and legacy Redux middleware.,0.980047,0.979310,0.004619,0.000581,1.000000,0.952163,0.962679,0.009170,0.000974,1.000000
+nomic_full_256,27,Using WebGL shaders to implement physically based rendering (PBR) materials.,1.000000,0.984251,0.003164,0.000431,1.000000,0.947584,0.972320,0.006851,0.000971,1.000000
+nomic_full_256,28,Designing a microstrip patch antenna for 2.4 GHz using HFSS.,0.882860,0.985402,0.003511,0.000512,1.000000,0.930296,0.978402,0.005917,0.000707,1.000000
+nomic_full_256,29,Mitigating SSRF vulnerabilities in a Node.js microservice handling user-provided webhooks.,0.942288,0.988440,0.004501,0.000594,1.000000,0.964025,0.974439,0.008961,0.001024,1.000000
+nomic_full_256,30,Configuring a reverse proxy to handle WebSocket connections with mutual TLS authentication.,0.900043,0.983206,0.005287,0.000670,1.000000,0.879269,0.966192,0.007787,0.000797,1.000000
+nomic_full_256,31,Write a python script to scrape product titles and prices from a Shopify store.,0.329196,0.987241,0.004489,0.000550,1.000000,0.617622,0.984032,0.007255,0.000869,1.000000
+nomic_full_256,32,Draft a cold outreach LinkedIn message for a SaaS product targeting HR directors.,0.788259,0.982237,0.009826,0.001229,1.000000,0.902594,0.971729,0.010470,0.001505,1.000000
+nomic_full_256,33,Generate a 30-day social media content calendar for a local coffee shop.,1.000000,0.969693,0.014829,0.001495,1.000000,0.998842,0.945535,0.027425,0.002550,1.000000
+nomic_full_256,34,Create a standard operating procedure (SOP) for onboarding new freelance writers.,0.962836,0.986070,0.004743,0.000646,1.000000,0.924462,0.966308,0.010247,0.001441,1.000000
+nomic_full_256,35,Write a comprehensive prompt to get an AI to act as a rigorous technical interviewer.,1.000000,0.985537,0.004072,0.000604,1.000000,0.970824,0.974486,0.006993,0.000870,1.000000
+nomic_full_256,36,Develop a workout plan for a beginner training for a 5k with bad knees.,0.942012,0.982362,0.004840,0.000700,1.000000,0.922129,0.950803,0.008481,0.001021,1.000000
+nomic_full_256,37,Outline a five-slide pitch deck for a pre-seed AI health-tech startup.,0.684763,0.970041,0.005816,0.000782,1.000000,0.835994,0.943315,0.017710,0.002012,1.000000
+nomic_full_256,38,Write a bash script that backs up a PostgreSQL database and uploads it to an S3 bucket daily.,0.924861,0.975533,0.006472,0.000923,1.000000,0.950527,0.960989,0.012559,0.001297,1.000000
+nomic_full_256,39,Create a template for a weekly one-on-one meeting agenda between a manager and a direct report.,0.866262,0.974546,0.006575,0.000832,1.000000,0.947096,0.963247,0.008958,0.001276,1.000000
+nomic_full_256,40,Generate a list of 20 creative name ideas for a plant-based dog food brand.,1.000000,0.985016,0.003088,0.000409,1.000000,0.950127,0.973673,0.005382,0.000623,1.000000
+nomic_full_512,1,"I'm having trouble getting my team to adopt the new CRM software, looking for change management tips.",0.820132,0.978086,0.006725,0.000799,1.000000,0.894557,0.962809,0.012216,0.001712,1.000000
+nomic_full_512,2,What's the best way to gently tell a client their budget is completely unrealistic?,0.952514,0.979473,0.005249,0.000780,1.000000,0.935384,0.962194,0.010435,0.001177,1.000000
+nomic_full_512,3,Our churn rate spiked last month and I need a framework to investigate why.,0.867503,0.961561,0.004879,0.000615,1.000000,0.718219,0.931838,0.018661,0.002557,1.000000
+nomic_full_512,4,Looking for ways to improve employee retention without just throwing money at the problem.,0.772840,0.982856,0.006016,0.000726,1.000000,0.938119,0.956195,0.015731,0.001619,1.000000
+nomic_full_512,5,I need help mediating a conflict between two senior engineers who strongly disagree on the system architecture.,0.962422,0.973970,0.006673,0.000827,1.000000,0.975530,0.946114,0.012556,0.001399,1.000000
+nomic_full_512,6,"How can I pitch a high-risk, high-reward marketing campaign to a conservative board of directors?",1.000000,0.978698,0.006297,0.000696,1.000000,0.811388,0.961424,0.009195,0.001042,1.000000
+nomic_full_512,7,"My startup is running out of runway, what are the immediate steps I should take?",0.572469,0.993979,0.002932,0.000338,1.000000,0.897715,0.983706,0.005025,0.000577,1.000000
+nomic_full_512,8,"I want to transition from a technical contributor to an engineering manager, what skills am I missing?",0.855441,0.984257,0.006737,0.000774,1.000000,0.931130,0.968069,0.011419,0.001155,1.000000
+nomic_full_512,9,We need to re-engage dormant users who haven't logged in for over six months.,0.834415,0.972394,0.009727,0.001277,1.000000,0.885191,0.964421,0.015576,0.001812,1.000000
+nomic_full_512,10,Help me figure out why our recent product launch didn't generate the buzz we expected.,0.973126,0.960775,0.010135,0.001347,1.000000,0.878780,0.922942,0.016959,0.001822,1.000000
+nomic_full_512,11,Is it legal for my landlord to keep my deposit for normal wear and tear in New York?,0.876557,0.974623,0.006566,0.000948,1.000000,0.967073,0.939972,0.019438,0.002205,1.000000
+nomic_full_512,12,"My React app is super laggy on mobile, what am I doing wrong?",0.936157,0.953635,0.011986,0.001652,1.000000,0.978037,0.924502,0.027672,0.003212,1.000000
+nomic_full_512,13,Can someone explain Docker to me like I'm 5?,0.736635,0.944456,0.016171,0.002141,1.000000,0.943398,0.931782,0.018269,0.002280,0.960000
+nomic_full_512,14,"I totally bombed my interview, how do I write a follow-up email that doesn't sound desperate?",0.871702,0.974952,0.004382,0.000678,1.000000,0.921299,0.963482,0.007872,0.001021,1.000000
+nomic_full_512,15,Why does my Wi-Fi keep dropping only when I'm on Zoom calls?,0.719145,0.977174,0.005992,0.000755,1.000000,0.825066,0.964093,0.010423,0.001193,1.000000
+nomic_full_512,16,Is there a quick way to clean up this messy Excel file without doing it manually?,0.882191,0.963720,0.011912,0.001720,1.000000,0.918943,0.935094,0.020228,0.002191,1.000000
+nomic_full_512,17,What happens if I accidentally put regular gas in a premium car?,0.665930,0.989102,0.003753,0.000444,1.000000,0.744445,0.974350,0.008316,0.000782,1.000000
+nomic_full_512,18,"I think my coworker is stealing my ideas, how do I bring this up to HR?",0.812700,0.978146,0.006914,0.000887,1.000000,0.943685,0.966711,0.014166,0.001558,1.000000
+nomic_full_512,19,How do I fix a leaky faucet in my kitchen without calling a plumber?,0.833398,0.966223,0.004332,0.000526,1.000000,0.967654,0.938301,0.011884,0.001366,1.000000
+nomic_full_512,20,"My dog keeps eating grass and throwing up, should I be worried?",0.356207,0.990084,0.003129,0.000389,1.000000,0.826061,0.982148,0.006399,0.000599,1.000000
+nomic_full_512,21,Configuring BGP routing policies for multi-homed AS with unequal bandwidth links.,0.849569,0.979888,0.003778,0.000485,1.000000,0.910137,0.968392,0.009895,0.000958,1.000000
+nomic_full_512,22,Optimizing garbage collection pauses in Java 17 using ZGC for low-latency trading applications.,0.301030,0.985310,0.005174,0.000640,1.000000,0.355020,0.982047,0.005912,0.000728,1.000000
+nomic_full_512,23,Implementing a custom loss function in PyTorch for highly imbalanced multi-class image segmentation.,0.278943,0.989323,0.004912,0.000535,1.000000,0.751693,0.975141,0.005030,0.000520,1.000000
+nomic_full_512,24,Troubleshooting 502 Bad Gateway errors in Kubernetes NGINX Ingress Controller behind an AWS ALB.,0.880427,0.970084,0.009886,0.001267,1.000000,0.952967,0.947769,0.017818,0.001831,0.960000
+nomic_full_512,25,Calculating the aerodynamic drag coefficient using OpenFOAM for a simplified Formula SAE car.,0.758680,0.983220,0.004170,0.000599,1.000000,0.885746,0.977481,0.007815,0.000909,1.000000
+nomic_full_512,26,Resolving dependency conflicts between React 18 concurrent mode and legacy Redux middleware.,0.729378,0.985772,0.006714,0.000849,1.000000,0.918286,0.958775,0.011156,0.001267,1.000000
+nomic_full_512,27,Using WebGL shaders to implement physically based rendering (PBR) materials.,0.819900,0.981835,0.005768,0.000693,1.000000,0.956266,0.957600,0.010130,0.001129,1.000000
+nomic_full_512,28,Designing a microstrip patch antenna for 2.4 GHz using HFSS.,0.386853,0.986354,0.003320,0.000440,1.000000,0.754006,0.983139,0.006642,0.000643,1.000000
+nomic_full_512,29,Mitigating SSRF vulnerabilities in a Node.js microservice handling user-provided webhooks.,0.547099,0.983020,0.005947,0.000819,1.000000,0.793524,0.978513,0.009192,0.001122,1.000000
+nomic_full_512,30,Configuring a reverse proxy to handle WebSocket connections with mutual TLS authentication.,0.971986,0.959288,0.006909,0.000999,1.000000,0.952808,0.929300,0.013047,0.001345,1.000000
+nomic_full_512,31,Write a python script to scrape product titles and prices from a Shopify store.,0.513518,0.989244,0.003356,0.000519,1.000000,0.939379,0.979298,0.007875,0.000907,1.000000
+nomic_full_512,32,Draft a cold outreach LinkedIn message for a SaaS product targeting HR directors.,0.942478,0.962712,0.010013,0.001280,1.000000,0.929980,0.952497,0.008754,0.001223,1.000000
+nomic_full_512,33,Generate a 30-day social media content calendar for a local coffee shop.,0.991351,0.947270,0.019893,0.002397,1.000000,0.988627,0.920466,0.033640,0.003755,1.000000
+nomic_full_512,34,Create a standard operating procedure (SOP) for onboarding new freelance writers.,0.907389,0.973485,0.005638,0.000708,1.000000,0.952719,0.954954,0.009096,0.001141,1.000000
+nomic_full_512,35,Write a comprehensive prompt to get an AI to act as a rigorous technical interviewer.,0.597665,0.985639,0.003788,0.000543,1.000000,0.925338,0.979338,0.006412,0.000996,1.000000
+nomic_full_512,36,Develop a workout plan for a beginner training for a 5k with bad knees.,0.822508,0.973864,0.003850,0.000433,1.000000,0.927047,0.947176,0.007717,0.000776,1.000000
+nomic_full_512,37,Outline a five-slide pitch deck for a pre-seed AI health-tech startup.,0.923198,0.963419,0.005614,0.000812,1.000000,0.906822,0.928720,0.022653,0.002502,1.000000
+nomic_full_512,38,Write a bash script that backs up a PostgreSQL database and uploads it to an S3 bucket daily.,0.741288,0.972373,0.007472,0.001055,1.000000,0.906295,0.945052,0.015657,0.001968,1.000000
+nomic_full_512,39,Create a template for a weekly one-on-one meeting agenda between a manager and a direct report.,0.834416,0.979975,0.007413,0.000969,1.000000,0.971164,0.962319,0.016645,0.001961,1.000000
+nomic_full_512,40,Generate a list of 20 creative name ideas for a plant-based dog food brand.,0.551526,0.978948,0.005457,0.000678,1.000000,0.701079,0.971583,0.008622,0.001183,1.000000
+nomic_full_768,1,"I'm having trouble getting my team to adopt the new CRM software, looking for change management tips.",1.000000,0.981099,0.007710,0.000905,1.000000,0.839905,0.973972,0.010557,0.001156,1.000000
+nomic_full_768,2,What's the best way to gently tell a client their budget is completely unrealistic?,0.000000,0.919539,0.031602,0.003188,1.000000,0.000000,0.933358,0.020566,0.002082,0.000000
+nomic_full_768,3,Our churn rate spiked last month and I need a framework to investigate why.,0.932232,0.973227,0.014026,0.001634,1.000000,0.951407,0.957902,0.024673,0.002459,1.000000
+nomic_full_768,4,Looking for ways to improve employee retention without just throwing money at the problem.,0.992591,0.969538,0.009429,0.001183,1.000000,0.999571,0.940666,0.018614,0.002037,1.000000
+nomic_full_768,5,I need help mediating a conflict between two senior engineers who strongly disagree on the system architecture.,0.914428,0.986684,0.003704,0.000450,1.000000,0.956983,0.966219,0.006883,0.000839,1.000000
+nomic_full_768,6,"How can I pitch a high-risk, high-reward marketing campaign to a conservative board of directors?",0.994225,0.984748,0.003806,0.000649,1.000000,0.985940,0.971061,0.006891,0.001036,1.000000
+nomic_full_768,7,"My startup is running out of runway, what are the immediate steps I should take?",0.000000,0.895391,0.026953,0.002891,1.000000,0.289065,0.927207,0.019206,0.001855,0.080000
+nomic_full_768,8,"I want to transition from a technical contributor to an engineering manager, what skills am I missing?",0.000000,0.878095,0.028855,0.003227,1.000000,0.279565,0.940710,0.012231,0.001226,0.120000
+nomic_full_768,9,We need to re-engage dormant users who haven't logged in for over six months.,0.000000,0.891853,0.030785,0.003486,0.800000,0.414488,0.931994,0.017650,0.001579,0.160000
+nomic_full_768,10,Help me figure out why our recent product launch didn't generate the buzz we expected.,0.999493,0.978365,0.009624,0.001162,1.000000,0.990617,0.963617,0.015369,0.001657,1.000000
+nomic_full_768,11,Is it legal for my landlord to keep my deposit for normal wear and tear in New York?,0.997587,0.964258,0.007730,0.001087,1.000000,0.986731,0.933716,0.015831,0.001787,1.000000
+nomic_full_768,12,"My React app is super laggy on mobile, what am I doing wrong?",0.000000,0.883605,0.031478,0.002779,1.000000,0.573449,0.951918,0.014147,0.001246,0.120000
+nomic_full_768,13,Can someone explain Docker to me like I'm 5?,0.906142,0.972468,0.008389,0.001122,1.000000,0.979038,0.950815,0.017580,0.002606,0.960000
+nomic_full_768,14,"I totally bombed my interview, how do I write a follow-up email that doesn't sound desperate?",0.000000,0.906095,0.031863,0.003588,0.320000,0.356207,0.933505,0.019318,0.002020,0.040000
+nomic_full_768,15,Why does my Wi-Fi keep dropping only when I'm on Zoom calls?,0.997617,0.991369,0.003257,0.000446,1.000000,0.875373,0.984228,0.006116,0.000684,1.000000
+nomic_full_768,16,Is there a quick way to clean up this messy Excel file without doing it manually?,0.231378,0.887623,0.033436,0.003501,0.600000,0.652579,0.906904,0.037660,0.003116,0.360000
+nomic_full_768,17,What happens if I accidentally put regular gas in a premium car?,0.999658,0.982914,0.005802,0.000589,1.000000,0.997812,0.966221,0.011656,0.000974,1.000000
+nomic_full_768,18,"I think my coworker is stealing my ideas, how do I bring this up to HR?",0.000000,0.892568,0.033122,0.003042,1.000000,0.262650,0.922202,0.019987,0.001941,0.200000
+nomic_full_768,19,How do I fix a leaky faucet in my kitchen without calling a plumber?,0.000000,0.906607,0.033895,0.003163,1.000000,0.000000,0.923403,0.018941,0.001575,0.360000
+nomic_full_768,20,"My dog keeps eating grass and throwing up, should I be worried?",0.986323,0.989620,0.003186,0.000396,1.000000,0.995446,0.977918,0.007125,0.000836,1.000000
+nomic_full_768,21,Configuring BGP routing policies for multi-homed AS with unequal bandwidth links.,0.000000,0.882882,0.030223,0.003245,1.000000,0.000000,0.935982,0.020671,0.001627,0.200000
+nomic_full_768,22,Optimizing garbage collection pauses in Java 17 using ZGC for low-latency trading applications.,0.971937,0.988123,0.002647,0.000342,1.000000,0.981915,0.978441,0.005341,0.000524,1.000000
+nomic_full_768,23,Implementing a custom loss function in PyTorch for highly imbalanced multi-class image segmentation.,1.000000,0.982513,0.004786,0.000552,1.000000,0.914701,0.965297,0.010827,0.001314,1.000000
+nomic_full_768,24,Troubleshooting 502 Bad Gateway errors in Kubernetes NGINX Ingress Controller behind an AWS ALB.,1.000000,0.942795,0.008359,0.001132,1.000000,0.966155,0.892512,0.015471,0.001869,1.000000
+nomic_full_768,25,Calculating the aerodynamic drag coefficient using OpenFOAM for a simplified Formula SAE car.,0.356207,0.895813,0.029977,0.003488,1.000000,0.630930,0.916599,0.020218,0.001582,0.280000
+nomic_full_768,26,Resolving dependency conflicts between React 18 concurrent mode and legacy Redux middleware.,0.000000,0.905235,0.029402,0.003393,1.000000,0.240772,0.955205,0.014126,0.001350,0.120000
+nomic_full_768,27,Using WebGL shaders to implement physically based rendering (PBR) materials.,0.999779,0.981804,0.003372,0.000468,1.000000,0.990372,0.964875,0.006566,0.000795,1.000000
+nomic_full_768,28,Designing a microstrip patch antenna for 2.4 GHz using HFSS.,0.959790,0.991163,0.003393,0.000402,1.000000,0.972992,0.982240,0.007274,0.000779,1.000000
+nomic_full_768,29,Mitigating SSRF vulnerabilities in a Node.js microservice handling user-provided webhooks.,0.000000,0.883313,0.032814,0.004041,1.000000,0.423190,0.926253,0.028838,0.002278,0.280000
+nomic_full_768,30,Configuring a reverse proxy to handle WebSocket connections with mutual TLS authentication.,0.000000,0.875830,0.031336,0.003982,1.000000,0.569516,0.906563,0.026176,0.002457,0.240000
+nomic_full_768,31,Write a python script to scrape product titles and prices from a Shopify store.,0.212746,0.874342,0.033127,0.003624,0.720000,0.579149,0.921317,0.026586,0.002772,0.240000
+nomic_full_768,32,Draft a cold outreach LinkedIn message for a SaaS product targeting HR directors.,0.000000,0.891769,0.032233,0.003711,0.080000,0.612294,0.926591,0.019896,0.001816,0.240000
+nomic_full_768,33,Generate a 30-day social media content calendar for a local coffee shop.,1.000000,0.968152,0.013805,0.001563,1.000000,1.000000,0.941985,0.025852,0.002676,1.000000
+nomic_full_768,34,Create a standard operating procedure (SOP) for onboarding new freelance writers.,0.000000,0.969996,0.013335,0.001664,1.000000,0.315465,0.957756,0.011931,0.001518,0.480000
+nomic_full_768,35,Write a comprehensive prompt to get an AI to act as a rigorous technical interviewer.,0.991751,0.987702,0.003031,0.000491,1.000000,0.995876,0.978277,0.006162,0.000898,1.000000
+nomic_full_768,36,Develop a workout plan for a beginner training for a 5k with bad knees.,0.999687,0.965417,0.003570,0.000540,1.000000,0.987677,0.934681,0.006776,0.000926,1.000000
+nomic_full_768,37,Outline a five-slide pitch deck for a pre-seed AI health-tech startup.,0.947733,0.962642,0.013050,0.001776,1.000000,0.915567,0.946766,0.020764,0.002258,1.000000
+nomic_full_768,38,Write a bash script that backs up a PostgreSQL database and uploads it to an S3 bucket daily.,0.959791,0.955530,0.006002,0.000810,1.000000,0.965808,0.919757,0.010764,0.001190,1.000000
+nomic_full_768,39,Create a template for a weekly one-on-one meeting agenda between a manager and a direct report.,0.000000,0.902733,0.030386,0.003744,0.200000,0.316674,0.957053,0.013721,0.001223,0.120000
+nomic_full_768,40,Generate a list of 20 creative name ideas for a plant-based dog food brand.,0.984681,0.986748,0.004292,0.000555,1.000000,0.920284,0.976560,0.007526,0.000905,1.000000
+nomic_struct_256,1,"I'm having trouble getting my team to adopt the new CRM software, looking for change management tips.",0.857647,0.976142,0.005700,0.000711,1.000000,0.933161,0.962575,0.008236,0.000997,1.000000
+nomic_struct_256,2,What's the best way to gently tell a client their budget is completely unrealistic?,0.836548,0.981387,0.004334,0.000552,1.000000,0.932458,0.968299,0.007870,0.000829,1.000000
+nomic_struct_256,3,Our churn rate spiked last month and I need a framework to investigate why.,0.744696,0.955777,0.007679,0.001125,1.000000,0.811828,0.953507,0.017249,0.002090,1.000000
+nomic_struct_256,4,Looking for ways to improve employee retention without just throwing money at the problem.,0.969616,0.951335,0.010997,0.001793,1.000000,0.932752,0.926587,0.020027,0.002531,1.000000
+nomic_struct_256,5,I need help mediating a conflict between two senior engineers who strongly disagree on the system architecture.,0.986456,0.972749,0.003990,0.000554,1.000000,0.977079,0.949031,0.007436,0.000915,1.000000
+nomic_struct_256,6,"How can I pitch a high-risk, high-reward marketing campaign to a conservative board of directors?",1.000000,0.981487,0.003181,0.000442,1.000000,0.928651,0.965519,0.006748,0.000868,1.000000
+nomic_struct_256,7,"My startup is running out of runway, what are the immediate steps I should take?",0.870866,0.980094,0.003856,0.000494,1.000000,0.923166,0.967702,0.009605,0.001052,1.000000
+nomic_struct_256,8,"I want to transition from a technical contributor to an engineering manager, what skills am I missing?",0.957665,0.982156,0.004545,0.000511,1.000000,0.958690,0.965374,0.008553,0.000914,1.000000
+nomic_struct_256,9,We need to re-engage dormant users who haven't logged in for over six months.,0.997331,0.972830,0.006725,0.000784,1.000000,0.934173,0.950603,0.011795,0.001362,1.000000
+nomic_struct_256,10,Help me figure out why our recent product launch didn't generate the buzz we expected.,0.978753,0.971250,0.007063,0.000967,1.000000,0.972340,0.950105,0.013424,0.001472,1.000000
+nomic_struct_256,11,Is it legal for my landlord to keep my deposit for normal wear and tear in New York?,0.518305,0.984475,0.005161,0.000637,1.000000,0.960599,0.953550,0.013013,0.001368,1.000000
+nomic_struct_256,12,"My React app is super laggy on mobile, what am I doing wrong?",1.000000,0.967168,0.009410,0.001398,1.000000,0.984412,0.939363,0.017098,0.002269,1.000000
+nomic_struct_256,13,Can someone explain Docker to me like I'm 5?,0.888034,0.957324,0.013789,0.001714,1.000000,0.945371,0.939996,0.015335,0.002269,1.000000
+nomic_struct_256,14,"I totally bombed my interview, how do I write a follow-up email that doesn't sound desperate?",0.806830,0.976072,0.007914,0.000919,1.000000,0.891751,0.964118,0.010617,0.001318,1.000000
+nomic_struct_256,15,Why does my Wi-Fi keep dropping only when I'm on Zoom calls?,0.944749,0.994083,0.002091,0.000274,1.000000,0.936582,0.988565,0.004237,0.000458,1.000000
+nomic_struct_256,16,Is there a quick way to clean up this messy Excel file without doing it manually?,0.782711,0.975102,0.009224,0.000986,1.000000,0.921572,0.953296,0.016491,0.002035,1.000000
+nomic_struct_256,17,What happens if I accidentally put regular gas in a premium car?,0.941771,0.983487,0.004628,0.000572,1.000000,0.868436,0.970183,0.008438,0.000890,1.000000
+nomic_struct_256,18,"I think my coworker is stealing my ideas, how do I bring this up to HR?",1.000000,0.974068,0.005750,0.000835,1.000000,0.670638,0.953346,0.014647,0.001639,1.000000
+nomic_struct_256,19,How do I fix a leaky faucet in my kitchen without calling a plumber?,0.870423,0.981545,0.004081,0.000548,1.000000,0.953533,0.962260,0.008477,0.000918,1.000000
+nomic_struct_256,20,"My dog keeps eating grass and throwing up, should I be worried?",0.672757,0.987529,0.003514,0.000504,1.000000,0.637544,0.982249,0.004374,0.000509,1.000000
+nomic_struct_256,21,Configuring BGP routing policies for multi-homed AS with unequal bandwidth links.,0.899015,0.982420,0.003003,0.000424,1.000000,0.924875,0.968461,0.008893,0.000870,1.000000
+nomic_struct_256,22,Optimizing garbage collection pauses in Java 17 using ZGC for low-latency trading applications.,1.000000,0.986587,0.003376,0.000470,1.000000,0.983292,0.974756,0.006323,0.000722,1.000000
+nomic_struct_256,23,Implementing a custom loss function in PyTorch for highly imbalanced multi-class image segmentation.,1.000000,0.988236,0.003426,0.000429,1.000000,1.000000,0.970334,0.007055,0.000686,1.000000
+nomic_struct_256,24,Troubleshooting 502 Bad Gateway errors in Kubernetes NGINX Ingress Controller behind an AWS ALB.,1.000000,0.961634,0.007328,0.000810,1.000000,0.922996,0.928161,0.014286,0.001825,0.960000
+nomic_struct_256,25,Calculating the aerodynamic drag coefficient using OpenFOAM for a simplified Formula SAE car.,0.558128,0.982398,0.005055,0.000555,1.000000,0.979524,0.961139,0.008877,0.001108,1.000000
+nomic_struct_256,26,Resolving dependency conflicts between React 18 concurrent mode and legacy Redux middleware.,1.000000,0.976872,0.006118,0.000928,1.000000,0.976025,0.957615,0.010917,0.001521,1.000000
+nomic_struct_256,27,Using WebGL shaders to implement physically based rendering (PBR) materials.,1.000000,0.986800,0.002439,0.000337,1.000000,0.956099,0.975213,0.004894,0.000708,1.000000
+nomic_struct_256,28,Designing a microstrip patch antenna for 2.4 GHz using HFSS.,0.912863,0.986056,0.003602,0.000475,1.000000,0.931953,0.976671,0.006389,0.000621,1.000000
+nomic_struct_256,29,Mitigating SSRF vulnerabilities in a Node.js microservice handling user-provided webhooks.,1.000000,0.983507,0.003814,0.000545,1.000000,0.936235,0.970088,0.006501,0.000871,1.000000
+nomic_struct_256,30,Configuring a reverse proxy to handle WebSocket connections with mutual TLS authentication.,0.357277,0.981578,0.003334,0.000471,1.000000,0.905010,0.980934,0.010043,0.001007,1.000000
+nomic_struct_256,31,Write a python script to scrape product titles and prices from a Shopify store.,0.934372,0.981952,0.004013,0.000665,1.000000,0.952818,0.975440,0.006283,0.000758,1.000000
+nomic_struct_256,32,Draft a cold outreach LinkedIn message for a SaaS product targeting HR directors.,0.870560,0.972599,0.007274,0.001108,1.000000,0.928724,0.964900,0.015591,0.001647,1.000000
+nomic_struct_256,33,Generate a 30-day social media content calendar for a local coffee shop.,0.999612,0.970018,0.014534,0.001543,1.000000,0.999537,0.946176,0.026350,0.002609,1.000000
+nomic_struct_256,34,Create a standard operating procedure (SOP) for onboarding new freelance writers.,0.616686,0.984544,0.004525,0.000643,1.000000,0.907852,0.974973,0.006296,0.000972,1.000000
+nomic_struct_256,35,Write a comprehensive prompt to get an AI to act as a rigorous technical interviewer.,0.961599,0.987135,0.004494,0.000605,1.000000,0.979653,0.978314,0.007856,0.000974,1.000000
+nomic_struct_256,36,Develop a workout plan for a beginner training for a 5k with bad knees.,0.278943,0.995252,0.001965,0.000277,1.000000,0.922677,0.951345,0.005481,0.000640,1.000000
+nomic_struct_256,37,Outline a five-slide pitch deck for a pre-seed AI health-tech startup.,0.967245,0.982027,0.003982,0.000536,1.000000,0.796386,0.954404,0.013076,0.001799,0.960000
+nomic_struct_256,38,Write a bash script that backs up a PostgreSQL database and uploads it to an S3 bucket daily.,0.925912,0.972796,0.005909,0.000895,1.000000,0.955115,0.945802,0.015397,0.001885,1.000000
+nomic_struct_256,39,Create a template for a weekly one-on-one meeting agenda between a manager and a direct report.,0.639928,0.984311,0.006114,0.000769,1.000000,0.930250,0.975700,0.007444,0.001096,1.000000
+nomic_struct_256,40,Generate a list of 20 creative name ideas for a plant-based dog food brand.,0.919385,0.988055,0.003886,0.000489,1.000000,0.966947,0.979203,0.007259,0.000799,1.000000
+nomic_struct_512,1,"I'm having trouble getting my team to adopt the new CRM software, looking for change management tips.",0.842693,0.964512,0.010957,0.001553,1.000000,0.898559,0.941185,0.017436,0.001932,1.000000
+nomic_struct_512,2,What's the best way to gently tell a client their budget is completely unrealistic?,0.878973,0.979433,0.007278,0.000885,1.000000,0.909169,0.967122,0.011903,0.001176,1.000000
+nomic_struct_512,3,Our churn rate spiked last month and I need a framework to investigate why.,0.887175,0.951399,0.007156,0.001168,1.000000,0.676059,0.921615,0.020968,0.002333,0.960000
+nomic_struct_512,4,Looking for ways to improve employee retention without just throwing money at the problem.,0.819900,0.970991,0.008138,0.001133,1.000000,0.913451,0.945837,0.014653,0.001841,1.000000
+nomic_struct_512,5,I need help mediating a conflict between two senior engineers who strongly disagree on the system architecture.,0.837155,0.976681,0.007254,0.000817,1.000000,0.895510,0.952979,0.008685,0.000956,1.000000
+nomic_struct_512,6,"How can I pitch a high-risk, high-reward marketing campaign to a conservative board of directors?",0.227670,0.982732,0.007305,0.000894,1.000000,0.715946,0.969491,0.011646,0.001183,1.000000
+nomic_struct_512,7,"My startup is running out of runway, what are the immediate steps I should take?",0.865851,0.978785,0.003795,0.000502,1.000000,0.893378,0.969264,0.010136,0.001198,1.000000
+nomic_struct_512,8,"I want to transition from a technical contributor to an engineering manager, what skills am I missing?",0.880611,0.975826,0.006721,0.000924,1.000000,0.931086,0.959716,0.012165,0.001211,1.000000
+nomic_struct_512,9,We need to re-engage dormant users who haven't logged in for over six months.,0.902086,0.970296,0.006711,0.000920,1.000000,0.904721,0.949818,0.016114,0.001729,1.000000
+nomic_struct_512,10,Help me figure out why our recent product launch didn't generate the buzz we expected.,0.825858,0.969958,0.005696,0.000796,1.000000,0.934556,0.932057,0.013836,0.001821,1.000000
+nomic_struct_512,11,Is it legal for my landlord to keep my deposit for normal wear and tear in New York?,0.977709,0.957365,0.008995,0.001175,1.000000,0.944651,0.917845,0.014212,0.001531,1.000000
+nomic_struct_512,12,"My React app is super laggy on mobile, what am I doing wrong?",0.875283,0.974770,0.005205,0.000641,1.000000,0.936965,0.943490,0.014383,0.001569,1.000000
+nomic_struct_512,13,Can someone explain Docker to me like I'm 5?,0.894544,0.952517,0.018196,0.002223,1.000000,0.906088,0.928209,0.019182,0.002226,1.000000
+nomic_struct_512,14,"I totally bombed my interview, how do I write a follow-up email that doesn't sound desperate?",0.834470,0.973290,0.007441,0.001236,1.000000,0.951175,0.957843,0.012722,0.001619,1.000000
+nomic_struct_512,15,Why does my Wi-Fi keep dropping only when I'm on Zoom calls?,0.737881,0.977050,0.008472,0.000969,1.000000,0.753448,0.968310,0.010006,0.001042,1.000000
+nomic_struct_512,16,Is there a quick way to clean up this messy Excel file without doing it manually?,0.444680,0.984851,0.004211,0.000491,1.000000,0.943020,0.955443,0.015555,0.001502,1.000000
+nomic_struct_512,17,What happens if I accidentally put regular gas in a premium car?,0.908266,0.986898,0.002937,0.000338,1.000000,0.873938,0.969772,0.006374,0.000740,1.000000
+nomic_struct_512,18,"I think my coworker is stealing my ideas, how do I bring this up to HR?",0.497198,0.986392,0.003659,0.000523,1.000000,0.837425,0.969596,0.008393,0.000752,1.000000
+nomic_struct_512,19,How do I fix a leaky faucet in my kitchen without calling a plumber?,0.940639,0.977277,0.004517,0.000600,1.000000,0.919255,0.950799,0.008508,0.001132,1.000000
+nomic_struct_512,20,"My dog keeps eating grass and throwing up, should I be worried?",0.664786,0.981266,0.005059,0.000588,1.000000,0.652850,0.974600,0.009859,0.000987,1.000000
+nomic_struct_512,21,Configuring BGP routing policies for multi-homed AS with unequal bandwidth links.,0.386853,0.988290,0.004132,0.000575,1.000000,0.889149,0.982043,0.005835,0.000576,1.000000
+nomic_struct_512,22,Optimizing garbage collection pauses in Java 17 using ZGC for low-latency trading applications.,0.350886,0.991000,0.003877,0.000450,1.000000,0.659585,0.977194,0.006592,0.000836,1.000000
+nomic_struct_512,23,Implementing a custom loss function in PyTorch for highly imbalanced multi-class image segmentation.,0.741835,0.978001,0.004002,0.000535,1.000000,0.759432,0.953198,0.008013,0.000778,1.000000
+nomic_struct_512,24,Troubleshooting 502 Bad Gateway errors in Kubernetes NGINX Ingress Controller behind an AWS ALB.,0.766742,0.968672,0.013018,0.001525,1.000000,0.929434,0.935225,0.019045,0.002022,1.000000
+nomic_struct_512,25,Calculating the aerodynamic drag coefficient using OpenFOAM for a simplified Formula SAE car.,0.859305,0.980802,0.004188,0.000542,1.000000,0.890748,0.975653,0.007906,0.000820,1.000000
+nomic_struct_512,26,Resolving dependency conflicts between React 18 concurrent mode and legacy Redux middleware.,0.508798,0.984883,0.005537,0.000715,1.000000,0.687410,0.973461,0.010516,0.001075,1.000000
+nomic_struct_512,27,Using WebGL shaders to implement physically based rendering (PBR) materials.,0.732512,0.980072,0.006774,0.000986,1.000000,0.889753,0.971381,0.010410,0.001135,1.000000
+nomic_struct_512,28,Designing a microstrip patch antenna for 2.4 GHz using HFSS.,0.492131,0.983757,0.004327,0.000611,1.000000,0.763065,0.973821,0.007800,0.000911,1.000000
+nomic_struct_512,29,Mitigating SSRF vulnerabilities in a Node.js microservice handling user-provided webhooks.,0.739115,0.975695,0.007996,0.001212,1.000000,0.875584,0.968804,0.011296,0.001268,1.000000
+nomic_struct_512,30,Configuring a reverse proxy to handle WebSocket connections with mutual TLS authentication.,0.945207,0.963383,0.006026,0.000917,1.000000,0.955173,0.933590,0.013536,0.001668,1.000000
+nomic_struct_512,31,Write a python script to scrape product titles and prices from a Shopify store.,0.885573,0.983298,0.004018,0.000540,1.000000,0.795617,0.979357,0.007096,0.000784,1.000000
+nomic_struct_512,32,Draft a cold outreach LinkedIn message for a SaaS product targeting HR directors.,0.806127,0.974627,0.009417,0.001174,1.000000,0.940955,0.966806,0.013677,0.001534,1.000000
+nomic_struct_512,33,Generate a 30-day social media content calendar for a local coffee shop.,0.980046,0.948662,0.014603,0.002127,1.000000,0.995192,0.920955,0.027030,0.003254,1.000000
+nomic_struct_512,34,Create a standard operating procedure (SOP) for onboarding new freelance writers.,0.978680,0.975465,0.005092,0.000604,1.000000,0.918105,0.960495,0.008255,0.001114,1.000000
+nomic_struct_512,35,Write a comprehensive prompt to get an AI to act as a rigorous technical interviewer.,0.770144,0.984815,0.005668,0.000830,1.000000,0.962607,0.974945,0.009858,0.001142,1.000000
+nomic_struct_512,36,Develop a workout plan for a beginner training for a 5k with bad knees.,0.979034,0.969651,0.004334,0.000538,1.000000,0.918836,0.944941,0.006690,0.000730,1.000000
+nomic_struct_512,37,Outline a five-slide pitch deck for a pre-seed AI health-tech startup.,0.500000,0.980887,0.004720,0.000610,1.000000,0.908441,0.941162,0.019553,0.002063,0.960000
+nomic_struct_512,38,Write a bash script that backs up a PostgreSQL database and uploads it to an S3 bucket daily.,0.956604,0.956136,0.006648,0.000909,1.000000,0.912576,0.930633,0.014514,0.001620,1.000000
+nomic_struct_512,39,Create a template for a weekly one-on-one meeting agenda between a manager and a direct report.,0.948752,0.974871,0.008109,0.001018,1.000000,0.898667,0.967583,0.012532,0.001488,1.000000
+nomic_struct_512,40,Generate a list of 20 creative name ideas for a plant-based dog food brand.,0.244651,0.986402,0.004713,0.000602,1.000000,0.556719,0.981414,0.006534,0.000843,1.000000
+nomic_struct_768,1,"I'm having trouble getting my team to adopt the new CRM software, looking for change management tips.",0.851296,0.985122,0.006082,0.000802,1.000000,0.881745,0.977467,0.011246,0.001296,1.000000
+nomic_struct_768,2,What's the best way to gently tell a client their budget is completely unrealistic?,0.000000,0.913883,0.034415,0.003884,1.000000,0.255958,0.921284,0.019836,0.001954,0.160000
+nomic_struct_768,3,Our churn rate spiked last month and I need a framework to investigate why.,0.946033,0.974471,0.011764,0.001433,1.000000,0.943023,0.961741,0.015679,0.001903,1.000000
+nomic_struct_768,4,Looking for ways to improve employee retention without just throwing money at the problem.,0.988937,0.967800,0.008249,0.001119,1.000000,0.995561,0.942085,0.015094,0.001988,1.000000
+nomic_struct_768,5,I need help mediating a conflict between two senior engineers who strongly disagree on the system architecture.,0.985927,0.987201,0.003165,0.000382,1.000000,0.965324,0.973467,0.006242,0.000653,1.000000
+nomic_struct_768,6,"How can I pitch a high-risk, high-reward marketing campaign to a conservative board of directors?",0.983550,0.983263,0.003559,0.000579,1.000000,0.998331,0.968581,0.007280,0.000970,1.000000
+nomic_struct_768,7,"My startup is running out of runway, what are the immediate steps I should take?",0.000000,0.905980,0.037081,0.004374,1.000000,0.891722,0.919981,0.022873,0.001959,0.280000
+nomic_struct_768,8,"I want to transition from a technical contributor to an engineering manager, what skills am I missing?",0.000000,0.894456,0.037068,0.004437,1.000000,0.218104,0.920519,0.021552,0.002235,0.320000
+nomic_struct_768,9,We need to re-engage dormant users who haven't logged in for over six months.,0.000000,0.925984,0.034195,0.003518,1.000000,0.833294,0.931702,0.019354,0.002024,0.240000
+nomic_struct_768,10,Help me figure out why our recent product launch didn't generate the buzz we expected.,0.999710,0.976791,0.009761,0.001238,1.000000,0.997133,0.958126,0.016904,0.002023,1.000000
+nomic_struct_768,11,Is it legal for my landlord to keep my deposit for normal wear and tear in New York?,0.957771,0.969103,0.005549,0.000805,1.000000,0.984682,0.940446,0.013929,0.001369,1.000000
+nomic_struct_768,12,"My React app is super laggy on mobile, what am I doing wrong?",0.000000,0.925681,0.028769,0.003232,1.000000,0.554988,0.954154,0.017317,0.001442,0.360000
+nomic_struct_768,13,Can someone explain Docker to me like I'm 5?,0.997839,0.964698,0.009552,0.001448,1.000000,0.999313,0.933371,0.016970,0.002370,1.000000
+nomic_struct_768,14,"I totally bombed my interview, how do I write a follow-up email that doesn't sound desperate?",0.000000,0.916791,0.032051,0.003662,0.880000,0.606519,0.926629,0.022184,0.002151,0.120000
+nomic_struct_768,15,Why does my Wi-Fi keep dropping only when I'm on Zoom calls?,0.873231,0.988699,0.003461,0.000481,1.000000,0.892807,0.978930,0.008329,0.000863,1.000000
+nomic_struct_768,16,Is there a quick way to clean up this messy Excel file without doing it manually?,0.000000,0.918271,0.033056,0.003776,1.000000,0.551656,0.913323,0.022699,0.002354,0.280000
+nomic_struct_768,17,What happens if I accidentally put regular gas in a premium car?,1.000000,0.988831,0.004630,0.000572,1.000000,0.961762,0.978145,0.008682,0.000846,1.000000
+nomic_struct_768,18,"I think my coworker is stealing my ideas, how do I bring this up to HR?",0.000000,0.911591,0.034900,0.003969,1.000000,0.000000,0.938724,0.016353,0.001506,0.400000
+nomic_struct_768,19,How do I fix a leaky faucet in my kitchen without calling a plumber?,0.000000,0.917321,0.031235,0.003378,1.000000,0.000000,0.942669,0.017303,0.001436,0.960000
+nomic_struct_768,20,"My dog keeps eating grass and throwing up, should I be worried?",0.999256,0.988341,0.003273,0.000423,1.000000,0.999830,0.976252,0.006768,0.000732,1.000000
+nomic_struct_768,21,Configuring BGP routing policies for multi-homed AS with unequal bandwidth links.,0.000000,0.923390,0.031112,0.003469,1.000000,0.000000,0.923195,0.022276,0.002044,0.640000
+nomic_struct_768,22,Optimizing garbage collection pauses in Java 17 using ZGC for low-latency trading applications.,0.976308,0.988613,0.003049,0.000374,1.000000,0.954072,0.978693,0.005942,0.000600,1.000000
+nomic_struct_768,23,Implementing a custom loss function in PyTorch for highly imbalanced multi-class image segmentation.,0.897231,0.984506,0.003771,0.000465,1.000000,0.955346,0.969622,0.008912,0.000917,1.000000
+nomic_struct_768,24,Troubleshooting 502 Bad Gateway errors in Kubernetes NGINX Ingress Controller behind an AWS ALB.,0.993936,0.952020,0.007146,0.001051,1.000000,0.959089,0.895140,0.013821,0.001637,1.000000
+nomic_struct_768,25,Calculating the aerodynamic drag coefficient using OpenFOAM for a simplified Formula SAE car.,1.000000,0.917708,0.033221,0.003634,1.000000,0.571903,0.924603,0.017024,0.001872,0.840000
+nomic_struct_768,26,Resolving dependency conflicts between React 18 concurrent mode and legacy Redux middleware.,0.000000,0.909468,0.032149,0.003670,1.000000,0.000000,0.925681,0.019850,0.002077,0.360000
+nomic_struct_768,27,Using WebGL shaders to implement physically based rendering (PBR) materials.,1.000000,0.982096,0.004731,0.000756,1.000000,0.986577,0.966963,0.008501,0.001201,1.000000
+nomic_struct_768,28,Designing a microstrip patch antenna for 2.4 GHz using HFSS.,1.000000,0.990173,0.003792,0.000471,1.000000,0.979156,0.981224,0.007680,0.000759,1.000000
+nomic_struct_768,29,Mitigating SSRF vulnerabilities in a Node.js microservice handling user-provided webhooks.,0.000000,0.938015,0.032730,0.003188,1.000000,0.348369,0.943339,0.025082,0.002018,0.480000
+nomic_struct_768,30,Configuring a reverse proxy to handle WebSocket connections with mutual TLS authentication.,0.000000,0.936592,0.030592,0.003469,1.000000,0.231307,0.950630,0.022156,0.002121,0.600000
+nomic_struct_768,31,Write a python script to scrape product titles and prices from a Shopify store.,0.000000,0.920913,0.026650,0.003242,1.000000,0.278943,0.952941,0.017733,0.001798,0.160000
+nomic_struct_768,32,Draft a cold outreach LinkedIn message for a SaaS product targeting HR directors.,0.000000,0.916719,0.027787,0.003692,0.240000,0.358738,0.927950,0.026418,0.002526,0.120000
+nomic_struct_768,33,Generate a 30-day social media content calendar for a local coffee shop.,0.999974,0.968104,0.013302,0.001563,1.000000,1.000000,0.941814,0.024958,0.002679,1.000000
+nomic_struct_768,34,Create a standard operating procedure (SOP) for onboarding new freelance writers.,0.000000,0.962998,0.017675,0.002133,1.000000,0.000000,0.968227,0.012544,0.001204,0.440000
+nomic_struct_768,35,Write a comprehensive prompt to get an AI to act as a rigorous technical interviewer.,1.000000,0.987052,0.003682,0.000501,1.000000,0.987428,0.976720,0.006272,0.000854,1.000000
+nomic_struct_768,36,Develop a workout plan for a beginner training for a 5k with bad knees.,0.998738,0.970703,0.003437,0.000438,1.000000,0.992305,0.944283,0.007081,0.000818,1.000000
+nomic_struct_768,37,Outline a five-slide pitch deck for a pre-seed AI health-tech startup.,0.734753,0.970235,0.010416,0.001399,1.000000,0.897124,0.946890,0.020903,0.002621,1.000000
+nomic_struct_768,38,Write a bash script that backs up a PostgreSQL database and uploads it to an S3 bucket daily.,0.700131,0.989096,0.004939,0.000593,1.000000,0.957101,0.943595,0.008994,0.001153,1.000000
+nomic_struct_768,39,Create a template for a weekly one-on-one meeting agenda between a manager and a direct report.,0.000000,0.918966,0.031965,0.003799,0.320000,0.000000,0.944066,0.016426,0.001864,0.000000
+nomic_struct_768,40,Generate a list of 20 creative name ideas for a plant-based dog food brand.,0.998227,0.986123,0.004127,0.000492,1.000000,0.983323,0.974664,0.007678,0.000826,1.000000
+emb_v1,1,"I'm having trouble getting my team to adopt the new CRM software, looking for change management tips.",1.000000,0.949567,0.009993,0.001190,1.000000,1.000000,0.896019,0.021835,0.002039,1.000000
+emb_v1,2,What's the best way to gently tell a client their budget is completely unrealistic?,1.000000,0.953933,0.019439,0.002068,1.000000,1.000000,0.906595,0.041473,0.003544,1.000000
+emb_v1,3,Our churn rate spiked last month and I need a framework to investigate why.,1.000000,0.969810,0.011351,0.001471,1.000000,1.000000,0.937808,0.024182,0.002522,1.000000
+emb_v1,4,Looking for ways to improve employee retention without just throwing money at the problem.,1.000000,0.933456,0.024365,0.002788,1.000000,1.000000,0.868074,0.051943,0.004779,1.000000
+emb_v1,5,I need help mediating a conflict between two senior engineers who strongly disagree on the system architecture.,1.000000,0.952408,0.025357,0.002437,1.000000,1.000000,0.898102,0.057573,0.004178,1.000000
+emb_v1,6,"How can I pitch a high-risk, high-reward marketing campaign to a conservative board of directors?",1.000000,0.980248,0.004194,0.000468,1.000000,1.000000,0.955021,0.009803,0.000802,1.000000
+emb_v1,7,"My startup is running out of runway, what are the immediate steps I should take?",0.999962,0.927380,0.013664,0.001830,1.000000,1.000000,0.843245,0.032439,0.003137,1.000000
+emb_v1,8,"I want to transition from a technical contributor to an engineering manager, what skills am I missing?",1.000000,0.945025,0.009915,0.001335,1.000000,1.000000,0.881087,0.023004,0.002290,1.000000
+emb_v1,9,We need to re-engage dormant users who haven't logged in for over six months.,0.384343,0.886380,0.062170,0.004812,1.000000,0.891864,0.817237,0.066995,0.003916,0.960000
+emb_v1,10,Help me figure out why our recent product launch didn't generate the buzz we expected.,1.000000,0.969491,0.010915,0.001253,1.000000,1.000000,0.932464,0.025123,0.002147,1.000000
+emb_v1,11,Is it legal for my landlord to keep my deposit for normal wear and tear in New York?,0.000000,0.862532,0.018142,0.001081,1.000000,0.956438,0.703948,0.055960,0.002595,0.800000
+emb_v1,12,"My React app is super laggy on mobile, what am I doing wrong?",1.000000,0.926476,0.024200,0.002715,1.000000,1.000000,0.845791,0.055599,0.004655,1.000000
+emb_v1,13,Can someone explain Docker to me like I'm 5?,1.000000,0.910583,0.030605,0.004028,1.000000,0.985070,0.831696,0.061869,0.006749,1.000000
+emb_v1,14,"I totally bombed my interview, how do I write a follow-up email that doesn't sound desperate?",1.000000,0.964884,0.009533,0.001276,1.000000,1.000000,0.929165,0.019968,0.002187,1.000000
+emb_v1,15,Why does my Wi-Fi keep dropping only when I'm on Zoom calls?,1.000000,0.961906,0.008315,0.000823,1.000000,1.000000,0.904916,0.022063,0.001411,1.000000
+emb_v1,16,Is there a quick way to clean up this messy Excel file without doing it manually?,1.000000,0.941916,0.017167,0.001800,1.000000,0.965076,0.886113,0.035411,0.002984,1.000000
+emb_v1,17,What happens if I accidentally put regular gas in a premium car?,0.000000,0.851968,0.076968,0.004566,1.000000,0.000000,0.895056,0.031065,0.001816,1.000000
+emb_v1,18,"I think my coworker is stealing my ideas, how do I bring this up to HR?",1.000000,0.933107,0.020130,0.002612,1.000000,1.000000,0.863068,0.044550,0.004477,1.000000
+emb_v1,19,How do I fix a leaky faucet in my kitchen without calling a plumber?,0.000000,0.834053,0.073725,0.004271,1.000000,0.457662,0.939208,0.022108,0.001009,1.000000
+emb_v1,20,"My dog keeps eating grass and throwing up, should I be worried?",0.000000,0.800584,0.072437,0.004879,1.000000,0.000000,0.846549,0.031961,0.001459,1.000000
+emb_v1,21,Configuring BGP routing policies for multi-homed AS with unequal bandwidth links.,1.000000,0.974637,0.006520,0.000815,1.000000,1.000000,0.938162,0.016515,0.001396,1.000000
+emb_v1,22,Optimizing garbage collection pauses in Java 17 using ZGC for low-latency trading applications.,0.000000,0.848505,0.078057,0.004563,1.000000,0.630930,0.949654,0.025140,0.001146,1.000000
+emb_v1,23,Implementing a custom loss function in PyTorch for highly imbalanced multi-class image segmentation.,0.000000,0.856071,0.073262,0.004695,1.000000,0.971193,0.822978,0.066214,0.003518,0.920000
+emb_v1,24,Troubleshooting 502 Bad Gateway errors in Kubernetes NGINX Ingress Controller behind an AWS ALB.,1.000000,0.956546,0.013812,0.001463,1.000000,0.990456,0.909723,0.031880,0.002482,1.000000
+emb_v1,25,Calculating the aerodynamic drag coefficient using OpenFOAM for a simplified Formula SAE car.,0.267482,0.839978,0.070234,0.004475,1.000000,0.758374,0.854081,0.039858,0.002165,1.000000
+emb_v1,26,Resolving dependency conflicts between React 18 concurrent mode and legacy Redux middleware.,1.000000,0.975776,0.009206,0.001058,1.000000,1.000000,0.943105,0.022371,0.001813,1.000000
+emb_v1,27,Using WebGL shaders to implement physically based rendering (PBR) materials.,0.289065,0.837129,0.076499,0.004663,1.000000,0.736234,0.849117,0.036546,0.001714,1.000000
+emb_v1,28,Designing a microstrip patch antenna for 2.4 GHz using HFSS.,1.000000,0.986905,0.004065,0.000490,1.000000,1.000000,0.965571,0.010928,0.000841,1.000000
+emb_v1,29,Mitigating SSRF vulnerabilities in a Node.js microservice handling user-provided webhooks.,0.000000,0.860475,0.063551,0.004234,1.000000,0.616278,0.927790,0.017285,0.000869,0.840000
+emb_v1,30,Configuring a reverse proxy to handle WebSocket connections with mutual TLS authentication.,1.000000,0.922125,0.026300,0.002711,1.000000,0.977870,0.831401,0.069132,0.004496,1.000000
+emb_v1,31,Write a python script to scrape product titles and prices from a Shopify store.,0.000000,0.864064,0.047915,0.003954,1.000000,0.395648,0.920630,0.036172,0.002168,0.800000
+emb_v1,32,Draft a cold outreach LinkedIn message for a SaaS product targeting HR directors.,1.000000,0.974394,0.011034,0.001457,1.000000,1.000000,0.947708,0.023169,0.002498,1.000000
+emb_v1,33,Generate a 30-day social media content calendar for a local coffee shop.,1.000000,0.955656,0.015230,0.001938,1.000000,1.000000,0.911495,0.031870,0.003323,1.000000
+emb_v1,34,Create a standard operating procedure (SOP) for onboarding new freelance writers.,1.000000,0.962884,0.004021,0.000520,1.000000,1.000000,0.920534,0.009006,0.000891,1.000000
+emb_v1,35,Write a comprehensive prompt to get an AI to act as a rigorous technical interviewer.,0.000000,0.878078,0.057343,0.004992,1.000000,0.470592,0.901729,0.033345,0.002287,0.880000
+emb_v1,36,Develop a workout plan for a beginner training for a 5k with bad knees.,1.000000,0.946037,0.014484,0.001809,1.000000,0.992090,0.884217,0.040420,0.003194,1.000000
+emb_v1,37,Outline a five-slide pitch deck for a pre-seed AI health-tech startup.,1.000000,0.952524,0.020366,0.002710,1.000000,1.000000,0.906405,0.042194,0.004646,1.000000
+emb_v1,38,Write a bash script that backs up a PostgreSQL database and uploads it to an S3 bucket daily.,1.000000,0.872034,0.025742,0.002476,1.000000,1.000000,0.743639,0.060474,0.004245,1.000000
+emb_v1,39,Create a template for a weekly one-on-one meeting agenda between a manager and a direct report.,0.000000,0.880461,0.045480,0.004062,1.000000,0.677000,0.886292,0.033709,0.002321,0.560000
+emb_v1,40,Generate a list of 20 creative name ideas for a plant-based dog food brand.,1.000000,0.943559,0.018455,0.002174,1.000000,1.000000,0.881081,0.041642,0.003727,1.000000
+emb_v2,1,"I'm having trouble getting my team to adopt the new CRM software, looking for change management tips.",1.000000,0.957278,0.009468,0.001069,1.000000,1.000000,0.909935,0.020999,0.001833,1.000000
+emb_v2,2,What's the best way to gently tell a client their budget is completely unrealistic?,1.000000,0.955261,0.014630,0.001543,1.000000,1.000000,0.904526,0.032973,0.002645,1.000000
+emb_v2,3,Our churn rate spiked last month and I need a framework to investigate why.,1.000000,0.938917,0.022364,0.002128,1.000000,0.961710,0.879621,0.045954,0.003417,1.000000
+emb_v2,4,Looking for ways to improve employee retention without just throwing money at the problem.,1.000000,0.925404,0.021846,0.002532,1.000000,0.991631,0.851232,0.047238,0.004334,1.000000
+emb_v2,5,I need help mediating a conflict between two senior engineers who strongly disagree on the system architecture.,1.000000,0.959715,0.021555,0.001932,1.000000,1.000000,0.910708,0.050348,0.003312,1.000000
+emb_v2,6,"How can I pitch a high-risk, high-reward marketing campaign to a conservative board of directors?",1.000000,0.979692,0.007264,0.000903,1.000000,1.000000,0.953075,0.017254,0.001548,1.000000
+emb_v2,7,"My startup is running out of runway, what are the immediate steps I should take?",1.000000,0.924885,0.007629,0.001018,1.000000,1.000000,0.835337,0.018518,0.001745,1.000000
+emb_v2,8,"I want to transition from a technical contributor to an engineering manager, what skills am I missing?",1.000000,0.937870,0.009019,0.001191,1.000000,1.000000,0.862883,0.021633,0.002042,1.000000
+emb_v2,9,We need to re-engage dormant users who haven't logged in for over six months.,0.396023,0.902718,0.035267,0.002819,1.000000,0.922833,0.825325,0.092652,0.004739,1.000000
+emb_v2,10,Help me figure out why our recent product launch didn't generate the buzz we expected.,1.000000,0.969608,0.008208,0.000813,1.000000,1.000000,0.932295,0.019017,0.001394,1.000000
+emb_v2,11,Is it legal for my landlord to keep my deposit for normal wear and tear in New York?,0.000000,0.872128,0.063173,0.003618,1.000000,0.841294,0.808749,0.057142,0.002130,0.960000
+emb_v2,12,"My React app is super laggy on mobile, what am I doing wrong?",1.000000,0.920153,0.021355,0.002254,1.000000,0.990609,0.832552,0.049156,0.003820,1.000000
+emb_v2,13,Can someone explain Docker to me like I'm 5?,1.000000,0.921439,0.026983,0.003602,1.000000,0.994222,0.844016,0.057470,0.006051,1.000000
+emb_v2,14,"I totally bombed my interview, how do I write a follow-up email that doesn't sound desperate?",1.000000,0.948677,0.018772,0.001943,1.000000,0.815758,0.909328,0.032520,0.002981,1.000000
+emb_v2,15,Why does my Wi-Fi keep dropping only when I'm on Zoom calls?,1.000000,0.967843,0.007542,0.000699,1.000000,1.000000,0.919481,0.019879,0.001197,1.000000
+emb_v2,16,Is there a quick way to clean up this messy Excel file without doing it manually?,1.000000,0.919918,0.020937,0.002445,1.000000,0.966671,0.843206,0.050153,0.004394,1.000000
+emb_v2,17,What happens if I accidentally put regular gas in a premium car?,0.000000,0.872481,0.044535,0.003293,1.000000,0.000000,0.889030,0.038035,0.001531,1.000000
+emb_v2,18,"I think my coworker is stealing my ideas, how do I bring this up to HR?",1.000000,0.937838,0.018401,0.002603,1.000000,1.000000,0.869930,0.041507,0.004462,1.000000
+emb_v2,19,How do I fix a leaky faucet in my kitchen without calling a plumber?,0.000000,0.872603,0.024996,0.002233,1.000000,1.000000,0.892425,0.027062,0.001147,1.000000
+emb_v2,20,"My dog keeps eating grass and throwing up, should I be worried?",0.000000,0.874051,0.034834,0.002551,1.000000,0.000000,0.894252,0.046347,0.001662,1.000000
+emb_v2,21,Configuring BGP routing policies for multi-homed AS with unequal bandwidth links.,1.000000,0.981696,0.007507,0.000773,1.000000,1.000000,0.954513,0.019186,0.001324,1.000000
+emb_v2,22,Optimizing garbage collection pauses in Java 17 using ZGC for low-latency trading applications.,0.000000,0.870478,0.050801,0.003430,1.000000,0.386853,0.877124,0.048547,0.002230,1.000000
+emb_v2,23,Implementing a custom loss function in PyTorch for highly imbalanced multi-class image segmentation.,0.262035,0.864985,0.043196,0.003098,1.000000,0.854765,0.784195,0.070651,0.003417,0.960000
+emb_v2,24,Troubleshooting 502 Bad Gateway errors in Kubernetes NGINX Ingress Controller behind an AWS ALB.,1.000000,0.945424,0.012127,0.001366,1.000000,1.000000,0.882358,0.028009,0.002342,1.000000
+emb_v2,25,Calculating the aerodynamic drag coefficient using OpenFOAM for a simplified Formula SAE car.,0.301922,0.867797,0.057360,0.003830,1.000000,0.769912,0.828502,0.037078,0.001401,1.000000
+emb_v2,26,Resolving dependency conflicts between React 18 concurrent mode and legacy Redux middleware.,1.000000,0.965422,0.010875,0.001119,1.000000,1.000000,0.919801,0.026473,0.001919,1.000000
+emb_v2,27,Using WebGL shaders to implement physically based rendering (PBR) materials.,0.000000,0.849278,0.045864,0.003202,1.000000,0.855873,0.875220,0.039821,0.001857,1.000000
+emb_v2,28,Designing a microstrip patch antenna for 2.4 GHz using HFSS.,1.000000,0.986026,0.004513,0.000462,1.000000,1.000000,0.962534,0.012395,0.000792,1.000000
+emb_v2,29,Mitigating SSRF vulnerabilities in a Node.js microservice handling user-provided webhooks.,0.000000,0.857765,0.041316,0.003151,1.000000,0.455475,0.849454,0.042736,0.002034,1.000000
+emb_v2,30,Configuring a reverse proxy to handle WebSocket connections with mutual TLS authentication.,0.999884,0.882720,0.022801,0.002525,1.000000,0.985108,0.745052,0.057436,0.004205,1.000000
+emb_v2,31,Write a python script to scrape product titles and prices from a Shopify store.,0.000000,0.866858,0.038041,0.003178,1.000000,0.460760,0.914598,0.025210,0.001341,0.880000
+emb_v2,32,Draft a cold outreach LinkedIn message for a SaaS product targeting HR directors.,1.000000,0.960534,0.016974,0.001844,1.000000,0.861030,0.922908,0.032918,0.002971,1.000000
+emb_v2,33,Generate a 30-day social media content calendar for a local coffee shop.,1.000000,0.937354,0.032801,0.003270,1.000000,1.000000,0.879203,0.067432,0.005606,1.000000
+emb_v2,34,Create a standard operating procedure (SOP) for onboarding new freelance writers.,1.000000,0.987187,0.005269,0.000662,1.000000,0.847168,0.971948,0.011438,0.001032,1.000000
+emb_v2,35,Write a comprehensive prompt to get an AI to act as a rigorous technical interviewer.,0.000000,0.894209,0.030367,0.002377,1.000000,0.682033,0.901535,0.029962,0.001685,0.560000
+emb_v2,36,Develop a workout plan for a beginner training for a 5k with bad knees.,1.000000,0.974623,0.005889,0.000587,1.000000,1.000000,0.878324,0.015119,0.001038,1.000000
+emb_v2,37,Outline a five-slide pitch deck for a pre-seed AI health-tech startup.,1.000000,0.948000,0.034602,0.003772,1.000000,0.953208,0.909014,0.057599,0.005132,1.000000
+emb_v2,38,Write a bash script that backs up a PostgreSQL database and uploads it to an S3 bucket daily.,0.973807,0.889157,0.030203,0.002775,1.000000,0.991885,0.747680,0.079305,0.006042,1.000000
+emb_v2,39,Create a template for a weekly one-on-one meeting agenda between a manager and a direct report.,0.000000,0.869633,0.036876,0.003428,0.920000,0.847196,0.831542,0.042607,0.002398,0.480000
+emb_v2,40,Generate a list of 20 creative name ideas for a plant-based dog food brand.,1.000000,0.952127,0.016709,0.001926,1.000000,1.000000,0.897370,0.038006,0.003302,1.000000
+emb_v4,1,"I'm having trouble getting my team to adopt the new CRM software, looking for change management tips.",1.000000,0.944297,0.010704,0.001242,1.000000,1.000000,0.884598,0.023673,0.002129,1.000000
+emb_v4,2,What's the best way to gently tell a client their budget is completely unrealistic?,1.000000,0.960348,0.016368,0.001815,1.000000,0.971884,0.916058,0.035980,0.003093,1.000000
+emb_v4,3,Our churn rate spiked last month and I need a framework to investigate why.,1.000000,0.948403,0.017320,0.002011,1.000000,0.990629,0.894740,0.036776,0.003411,1.000000
+emb_v4,4,Looking for ways to improve employee retention without just throwing money at the problem.,1.000000,0.925151,0.018694,0.002063,1.000000,1.000000,0.850684,0.040558,0.003537,1.000000
+emb_v4,5,I need help mediating a conflict between two senior engineers who strongly disagree on the system architecture.,1.000000,0.944862,0.018395,0.002028,1.000000,1.000000,0.881086,0.042544,0.003477,1.000000
+emb_v4,6,"How can I pitch a high-risk, high-reward marketing campaign to a conservative board of directors?",1.000000,0.981682,0.004349,0.000497,1.000000,1.000000,0.957971,0.010226,0.000852,1.000000
+emb_v4,7,"My startup is running out of runway, what are the immediate steps I should take?",1.000000,0.918024,0.015416,0.002082,1.000000,1.000000,0.823694,0.036953,0.003569,1.000000
+emb_v4,8,"I want to transition from a technical contributor to an engineering manager, what skills am I missing?",1.000000,0.943969,0.011496,0.001244,1.000000,1.000000,0.878262,0.026845,0.002133,1.000000
+emb_v4,9,We need to re-engage dormant users who haven't logged in for over six months.,0.221065,0.922365,0.029733,0.002260,1.000000,0.889690,0.837710,0.059201,0.003765,1.000000
+emb_v4,10,Help me figure out why our recent product launch didn't generate the buzz we expected.,1.000000,0.966458,0.009771,0.001174,1.000000,1.000000,0.925809,0.022561,0.002012,1.000000
+emb_v4,11,Is it legal for my landlord to keep my deposit for normal wear and tear in New York?,0.000000,0.903399,0.023445,0.001755,1.000000,0.947084,0.830372,0.053319,0.002419,0.960000
+emb_v4,12,"My React app is super laggy on mobile, what am I doing wrong?",1.000000,0.936446,0.022735,0.002952,1.000000,1.000000,0.866159,0.051764,0.005061,1.000000
+emb_v4,13,Can someone explain Docker to me like I'm 5?,1.000000,0.912536,0.026218,0.003126,1.000000,0.993283,0.829473,0.056807,0.005261,1.000000
+emb_v4,14,"I totally bombed my interview, how do I write a follow-up email that doesn't sound desperate?",1.000000,0.948759,0.015923,0.002225,1.000000,0.851719,0.899253,0.031985,0.003414,1.000000
+emb_v4,15,Why does my Wi-Fi keep dropping only when I'm on Zoom calls?,1.000000,0.963897,0.006996,0.000718,1.000000,1.000000,0.910167,0.018435,0.001230,1.000000
+emb_v4,16,Is there a quick way to clean up this messy Excel file without doing it manually?,1.000000,0.910123,0.019169,0.002620,1.000000,0.969759,0.828892,0.047984,0.004407,1.000000
+emb_v4,17,What happens if I accidentally put regular gas in a premium car?,0.000000,0.863334,0.045431,0.003758,1.000000,0.500000,0.863275,0.053250,0.002298,1.000000
+emb_v4,18,"I think my coworker is stealing my ideas, how do I bring this up to HR?",1.000000,0.933075,0.016955,0.001895,1.000000,1.000000,0.861410,0.038031,0.003248,1.000000
+emb_v4,19,How do I fix a leaky faucet in my kitchen without calling a plumber?,0.000000,0.884800,0.023401,0.002575,1.000000,0.000000,0.915097,0.024324,0.000956,1.000000
+emb_v4,20,"My dog keeps eating grass and throwing up, should I be worried?",0.000000,0.885840,0.026470,0.002329,1.000000,0.000000,0.923986,0.043939,0.001655,1.000000
+emb_v4,21,Configuring BGP routing policies for multi-homed AS with unequal bandwidth links.,1.000000,0.981111,0.007325,0.000901,1.000000,1.000000,0.953646,0.018493,0.001545,1.000000
+emb_v4,22,Optimizing garbage collection pauses in Java 17 using ZGC for low-latency trading applications.,0.000000,0.892721,0.016472,0.001395,1.000000,0.333333,0.936730,0.031029,0.001225,1.000000
+emb_v4,23,Implementing a custom loss function in PyTorch for highly imbalanced multi-class image segmentation.,0.402462,0.903537,0.031044,0.002490,1.000000,0.823612,0.802112,0.069362,0.003987,0.920000
+emb_v4,24,Troubleshooting 502 Bad Gateway errors in Kubernetes NGINX Ingress Controller behind an AWS ALB.,1.000000,0.931922,0.015600,0.002034,1.000000,1.000000,0.856448,0.035793,0.003487,1.000000
+emb_v4,25,Calculating the aerodynamic drag coefficient using OpenFOAM for a simplified Formula SAE car.,0.000000,0.894951,0.037375,0.003605,1.000000,0.508953,0.838266,0.033968,0.001996,1.000000
+emb_v4,26,Resolving dependency conflicts between React 18 concurrent mode and legacy Redux middleware.,1.000000,0.968932,0.007517,0.000919,1.000000,1.000000,0.928436,0.018069,0.001576,1.000000
+emb_v4,27,Using WebGL shaders to implement physically based rendering (PBR) materials.,0.000000,0.896301,0.032749,0.002554,1.000000,0.706883,0.879707,0.047617,0.002153,1.000000
+emb_v4,28,Designing a microstrip patch antenna for 2.4 GHz using HFSS.,1.000000,0.988929,0.003694,0.000358,1.000000,1.000000,0.970193,0.010139,0.000613,1.000000
+emb_v4,29,Mitigating SSRF vulnerabilities in a Node.js microservice handling user-provided webhooks.,0.000000,0.892148,0.035823,0.003092,1.000000,0.435308,0.854475,0.048030,0.002724,1.000000
+emb_v4,30,Configuring a reverse proxy to handle WebSocket connections with mutual TLS authentication.,0.999913,0.885929,0.035151,0.003374,1.000000,0.999913,0.753995,0.089072,0.005783,1.000000
+emb_v4,31,Write a python script to scrape product titles and prices from a Shopify store.,0.000000,0.900299,0.031509,0.002918,1.000000,0.348002,0.905577,0.032417,0.002003,1.000000
+emb_v4,32,Draft a cold outreach LinkedIn message for a SaaS product targeting HR directors.,1.000000,0.963082,0.012169,0.001765,1.000000,0.835587,0.933230,0.020961,0.002469,1.000000
+emb_v4,33,Generate a 30-day social media content calendar for a local coffee shop.,1.000000,0.931976,0.031312,0.003217,1.000000,1.000000,0.869640,0.064308,0.005516,1.000000
+emb_v4,34,Create a standard operating procedure (SOP) for onboarding new freelance writers.,1.000000,0.981981,0.007330,0.000801,1.000000,1.000000,0.960983,0.017557,0.001516,1.000000
+emb_v4,35,Write a comprehensive prompt to get an AI to act as a rigorous technical interviewer.,0.000000,0.925648,0.025523,0.001981,1.000000,0.481799,0.892864,0.041021,0.002647,0.880000
+emb_v4,36,Develop a workout plan for a beginner training for a 5k with bad knees.,1.000000,0.935386,0.005355,0.000535,1.000000,1.000000,0.852031,0.013461,0.000917,1.000000
+emb_v4,37,Outline a five-slide pitch deck for a pre-seed AI health-tech startup.,1.000000,0.938054,0.026530,0.002953,1.000000,0.981192,0.884381,0.046401,0.004120,1.000000
+emb_v4,38,Write a bash script that backs up a PostgreSQL database and uploads it to an S3 bucket daily.,1.000000,0.893899,0.022306,0.002596,1.000000,0.994779,0.755279,0.058801,0.004898,1.000000
+emb_v4,39,Create a template for a weekly one-on-one meeting agenda between a manager and a direct report.,0.000000,0.913781,0.027625,0.001873,0.960000,0.852917,0.832961,0.046202,0.002632,0.560000
+emb_v4,40,Generate a list of 20 creative name ideas for a plant-based dog food brand.,1.000000,0.946078,0.015612,0.001745,1.000000,1.000000,0.884004,0.035942,0.002991,1.000000
+emb_v5,1,"I'm having trouble getting my team to adopt the new CRM software, looking for change management tips.",1.000000,0.947811,0.010633,0.001352,1.000000,1.000000,0.891869,0.023412,0.002318,1.000000
+emb_v5,2,What's the best way to gently tell a client their budget is completely unrealistic?,1.000000,0.942489,0.019063,0.002155,1.000000,1.000000,0.880840,0.042261,0.003694,1.000000
+emb_v5,3,Our churn rate spiked last month and I need a framework to investigate why.,1.000000,0.937886,0.019393,0.002622,1.000000,0.987758,0.877571,0.039562,0.004355,1.000000
+emb_v5,4,Looking for ways to improve employee retention without just throwing money at the problem.,1.000000,0.922779,0.018155,0.002493,1.000000,0.986505,0.848785,0.038046,0.004215,1.000000
+emb_v5,5,I need help mediating a conflict between two senior engineers who strongly disagree on the system architecture.,1.000000,0.952753,0.017320,0.002079,1.000000,1.000000,0.899040,0.039222,0.003563,1.000000
+emb_v5,6,"How can I pitch a high-risk, high-reward marketing campaign to a conservative board of directors?",1.000000,0.982202,0.004871,0.000482,1.000000,1.000000,0.959926,0.011222,0.000827,1.000000
+emb_v5,7,"My startup is running out of runway, what are the immediate steps I should take?",1.000000,0.949214,0.012071,0.001378,1.000000,0.996636,0.875395,0.032874,0.002943,1.000000
+emb_v5,8,"I want to transition from a technical contributor to an engineering manager, what skills am I missing?",1.000000,0.968328,0.014997,0.001593,1.000000,0.989198,0.932069,0.036930,0.002734,1.000000
+emb_v5,9,We need to re-engage dormant users who haven't logged in for over six months.,1.000000,0.886961,0.025209,0.001955,1.000000,0.907150,0.831377,0.068649,0.003906,1.000000
+emb_v5,10,Help me figure out why our recent product launch didn't generate the buzz we expected.,1.000000,0.973158,0.009144,0.001229,1.000000,1.000000,0.939566,0.021324,0.002106,1.000000
+emb_v5,11,Is it legal for my landlord to keep my deposit for normal wear and tear in New York?,0.218104,0.952243,0.018026,0.001505,1.000000,0.915237,0.781724,0.053206,0.002417,1.000000
+emb_v5,12,"My React app is super laggy on mobile, what am I doing wrong?",1.000000,0.939925,0.021322,0.002344,1.000000,1.000000,0.871073,0.049375,0.004019,1.000000
+emb_v5,13,Can someone explain Docker to me like I'm 5?,1.000000,0.923949,0.027748,0.003024,1.000000,0.978159,0.849062,0.057736,0.005105,1.000000
+emb_v5,14,"I totally bombed my interview, how do I write a follow-up email that doesn't sound desperate?",1.000000,0.956498,0.016811,0.001806,1.000000,0.732395,0.918740,0.034582,0.002938,1.000000
+emb_v5,15,Why does my Wi-Fi keep dropping only when I'm on Zoom calls?,1.000000,0.968757,0.006243,0.000635,1.000000,1.000000,0.920736,0.016665,0.001088,1.000000
+emb_v5,16,Is there a quick way to clean up this messy Excel file without doing it manually?,1.000000,0.929731,0.012909,0.001807,1.000000,0.942399,0.862905,0.029052,0.002920,1.000000
+emb_v5,17,What happens if I accidentally put regular gas in a premium car?,0.000000,0.886696,0.032230,0.003154,1.000000,0.315465,0.906958,0.032130,0.001489,1.000000
+emb_v5,18,"I think my coworker is stealing my ideas, how do I bring this up to HR?",1.000000,0.936071,0.020359,0.002216,1.000000,0.995850,0.868673,0.044514,0.003759,1.000000
+emb_v5,19,How do I fix a leaky faucet in my kitchen without calling a plumber?,0.000000,0.904974,0.021494,0.001933,1.000000,0.790046,0.870382,0.024978,0.001284,1.000000
+emb_v5,20,"My dog keeps eating grass and throwing up, should I be worried?",0.000000,0.909436,0.022021,0.002529,1.000000,0.262650,0.908371,0.028398,0.001290,1.000000
+emb_v5,21,Configuring BGP routing policies for multi-homed AS with unequal bandwidth links.,1.000000,0.980321,0.008312,0.000762,1.000000,1.000000,0.950789,0.021431,0.001306,1.000000
+emb_v5,22,Optimizing garbage collection pauses in Java 17 using ZGC for low-latency trading applications.,0.000000,0.913758,0.020973,0.002140,1.000000,0.473487,0.915533,0.028868,0.001246,1.000000
+emb_v5,23,Implementing a custom loss function in PyTorch for highly imbalanced multi-class image segmentation.,0.500000,0.938173,0.027832,0.002220,1.000000,0.864470,0.826865,0.058866,0.003482,1.000000
+emb_v5,24,Troubleshooting 502 Bad Gateway errors in Kubernetes NGINX Ingress Controller behind an AWS ALB.,1.000000,0.948238,0.016014,0.001861,1.000000,0.991731,0.892571,0.038736,0.003162,1.000000
+emb_v5,25,Calculating the aerodynamic drag coefficient using OpenFOAM for a simplified Formula SAE car.,0.599483,0.913647,0.025599,0.002465,1.000000,0.831046,0.843140,0.022791,0.001138,1.000000
+emb_v5,26,Resolving dependency conflicts between React 18 concurrent mode and legacy Redux middleware.,1.000000,0.966783,0.009906,0.001190,1.000000,1.000000,0.922858,0.024100,0.002040,1.000000
+emb_v5,27,Using WebGL shaders to implement physically based rendering (PBR) materials.,0.000000,0.885990,0.020624,0.002047,1.000000,0.669488,0.871265,0.045189,0.002232,1.000000
+emb_v5,28,Designing a microstrip patch antenna for 2.4 GHz using HFSS.,1.000000,0.984627,0.005061,0.000585,1.000000,1.000000,0.959224,0.013782,0.001002,1.000000
+emb_v5,29,Mitigating SSRF vulnerabilities in a Node.js microservice handling user-provided webhooks.,0.000000,0.925119,0.025095,0.001993,1.000000,0.445261,0.927371,0.031339,0.001627,1.000000
+emb_v5,30,Configuring a reverse proxy to handle WebSocket connections with mutual TLS authentication.,1.000000,0.883218,0.021023,0.002955,1.000000,0.970811,0.750783,0.051614,0.004933,1.000000
+emb_v5,31,Write a python script to scrape product titles and prices from a Shopify store.,0.000000,0.909292,0.025133,0.002464,1.000000,0.423481,0.904726,0.024992,0.001562,1.000000
+emb_v5,32,Draft a cold outreach LinkedIn message for a SaaS product targeting HR directors.,1.000000,0.954352,0.013292,0.001581,1.000000,0.920743,0.910271,0.026871,0.002705,1.000000
+emb_v5,33,Generate a 30-day social media content calendar for a local coffee shop.,1.000000,0.933555,0.030563,0.003494,1.000000,1.000000,0.870708,0.063763,0.005989,1.000000
+emb_v5,34,Create a standard operating procedure (SOP) for onboarding new freelance writers.,1.000000,0.984773,0.006638,0.000792,1.000000,0.978973,0.968764,0.014990,0.001291,1.000000
+emb_v5,35,Write a comprehensive prompt to get an AI to act as a rigorous technical interviewer.,0.000000,0.929915,0.022885,0.002434,1.000000,0.424274,0.949301,0.016875,0.001143,0.400000
+emb_v5,36,Develop a workout plan for a beginner training for a 5k with bad knees.,1.000000,0.935906,0.010192,0.001019,1.000000,1.000000,0.857717,0.024686,0.001746,1.000000
+emb_v5,37,Outline a five-slide pitch deck for a pre-seed AI health-tech startup.,1.000000,0.930545,0.036199,0.003997,1.000000,0.907837,0.888046,0.044971,0.005104,1.000000
+emb_v5,38,Write a bash script that backs up a PostgreSQL database and uploads it to an S3 bucket daily.,1.000000,0.910239,0.021126,0.002065,1.000000,0.994725,0.779791,0.052074,0.003853,1.000000
+emb_v5,39,Create a template for a weekly one-on-one meeting agenda between a manager and a direct report.,0.000000,0.923541,0.025832,0.002079,0.960000,0.915357,0.836082,0.032754,0.001678,0.440000
+emb_v5,40,Generate a list of 20 creative name ideas for a plant-based dog food brand.,1.000000,0.944272,0.015559,0.001953,1.000000,1.000000,0.880939,0.035631,0.003348,1.000000
+emb_04,1,"I'm having trouble getting my team to adopt the new CRM software, looking for change management tips.",1.000000,0.960363,0.010678,0.001056,1.000000,1.000000,0.917236,0.023343,0.001810,1.000000
+emb_04,2,What's the best way to gently tell a client their budget is completely unrealistic?,1.000000,0.947611,0.018842,0.002245,1.000000,0.982067,0.894076,0.039918,0.003830,1.000000
+emb_04,3,Our churn rate spiked last month and I need a framework to investigate why.,1.000000,0.965315,0.014711,0.001723,1.000000,1.000000,0.928296,0.031625,0.002954,1.000000
+emb_04,4,Looking for ways to improve employee retention without just throwing money at the problem.,1.000000,0.921178,0.026883,0.003975,1.000000,0.993845,0.845250,0.056543,0.006663,1.000000
+emb_04,5,I need help mediating a conflict between two senior engineers who strongly disagree on the system architecture.,1.000000,0.944433,0.023160,0.002598,1.000000,1.000000,0.880021,0.053668,0.004453,1.000000
+emb_04,6,"How can I pitch a high-risk, high-reward marketing campaign to a conservative board of directors?",1.000000,0.981648,0.005916,0.000670,1.000000,1.000000,0.958090,0.013842,0.001149,1.000000
+emb_04,7,"My startup is running out of runway, what are the immediate steps I should take?",1.000000,0.967278,0.008102,0.001072,1.000000,1.000000,0.898397,0.021986,0.001922,1.000000
+emb_04,8,"I want to transition from a technical contributor to an engineering manager, what skills am I missing?",1.000000,0.943678,0.011562,0.001392,1.000000,1.000000,0.877235,0.027110,0.002386,1.000000
+emb_04,9,We need to re-engage dormant users who haven't logged in for over six months.,0.322215,0.905469,0.026252,0.002015,1.000000,0.937364,0.824460,0.060701,0.003606,1.000000
+emb_04,10,Help me figure out why our recent product launch didn't generate the buzz we expected.,0.999949,0.968638,0.010870,0.001329,1.000000,0.999949,0.930705,0.024997,0.002278,1.000000
+emb_04,11,Is it legal for my landlord to keep my deposit for normal wear and tear in New York?,0.000000,0.879560,0.034961,0.002676,1.000000,0.887670,0.783125,0.088973,0.003600,1.000000
+emb_04,12,"My React app is super laggy on mobile, what am I doing wrong?",1.000000,0.929343,0.021381,0.002398,1.000000,1.000000,0.852598,0.048620,0.004111,1.000000
+emb_04,13,Can someone explain Docker to me like I'm 5?,1.000000,0.903104,0.036790,0.004685,1.000000,0.987075,0.823068,0.070962,0.007544,1.000000
+emb_04,14,"I totally bombed my interview, how do I write a follow-up email that doesn't sound desperate?",1.000000,0.971538,0.010421,0.001304,1.000000,0.846623,0.943463,0.020178,0.002125,1.000000
+emb_04,15,Why does my Wi-Fi keep dropping only when I'm on Zoom calls?,1.000000,0.964298,0.009247,0.001034,1.000000,1.000000,0.913521,0.023646,0.001772,1.000000
+emb_04,16,Is there a quick way to clean up this messy Excel file without doing it manually?,1.000000,0.937002,0.020558,0.002005,1.000000,1.000000,0.873517,0.044273,0.003438,1.000000
+emb_04,17,What happens if I accidentally put regular gas in a premium car?,0.000000,0.852477,0.039546,0.003308,1.000000,0.409253,0.851846,0.039503,0.001590,1.000000
+emb_04,18,"I think my coworker is stealing my ideas, how do I bring this up to HR?",1.000000,0.941165,0.022570,0.002444,1.000000,1.000000,0.878169,0.050089,0.004191,1.000000
+emb_04,19,How do I fix a leaky faucet in my kitchen without calling a plumber?,0.000000,0.894467,0.032156,0.002357,1.000000,0.255958,0.899207,0.035463,0.001598,1.000000
+emb_04,20,"My dog keeps eating grass and throwing up, should I be worried?",0.000000,0.882269,0.025305,0.002160,1.000000,1.000000,0.830637,0.037943,0.002274,1.000000
+emb_04,21,Configuring BGP routing policies for multi-homed AS with unequal bandwidth links.,1.000000,0.971046,0.008750,0.000992,1.000000,1.000000,0.928809,0.022492,0.001700,1.000000
+emb_04,22,Optimizing garbage collection pauses in Java 17 using ZGC for low-latency trading applications.,0.000000,0.876628,0.029881,0.002490,1.000000,0.430677,0.868733,0.040895,0.002241,0.960000
+emb_04,23,Implementing a custom loss function in PyTorch for highly imbalanced multi-class image segmentation.,0.227670,0.888166,0.024726,0.002208,1.000000,0.930283,0.807244,0.059623,0.002978,0.960000
+emb_04,24,Troubleshooting 502 Bad Gateway errors in Kubernetes NGINX Ingress Controller behind an AWS ALB.,1.000000,0.940500,0.013154,0.001695,1.000000,0.994123,0.874221,0.029512,0.002800,1.000000
+emb_04,25,Calculating the aerodynamic drag coefficient using OpenFOAM for a simplified Formula SAE car.,0.000000,0.908199,0.025821,0.002198,1.000000,0.500000,0.901809,0.029049,0.001266,1.000000
+emb_04,26,Resolving dependency conflicts between React 18 concurrent mode and legacy Redux middleware.,1.000000,0.981796,0.008025,0.000825,1.000000,1.000000,0.956391,0.019737,0.001414,1.000000
+emb_04,27,Using WebGL shaders to implement physically based rendering (PBR) materials.,0.000000,0.884950,0.024745,0.002292,1.000000,0.399609,0.894096,0.029084,0.001353,0.960000
+emb_04,28,Designing a microstrip patch antenna for 2.4 GHz using HFSS.,0.999854,0.987516,0.003944,0.000439,1.000000,0.999854,0.966982,0.010651,0.000753,1.000000
+emb_04,29,Mitigating SSRF vulnerabilities in a Node.js microservice handling user-provided webhooks.,0.000000,0.902619,0.032195,0.002514,1.000000,0.253876,0.902991,0.036530,0.001664,0.960000
+emb_04,30,Configuring a reverse proxy to handle WebSocket connections with mutual TLS authentication.,0.999633,0.910608,0.032824,0.003021,1.000000,0.999633,0.802521,0.082279,0.005180,1.000000
+emb_04,31,Write a python script to scrape product titles and prices from a Shopify store.,0.000000,0.893965,0.029791,0.002477,1.000000,0.750804,0.849134,0.043358,0.002385,0.760000
+emb_04,32,Draft a cold outreach LinkedIn message for a SaaS product targeting HR directors.,1.000000,0.954492,0.013338,0.001708,1.000000,0.982945,0.908559,0.027656,0.002891,1.000000
+emb_04,33,Generate a 30-day social media content calendar for a local coffee shop.,1.000000,0.952688,0.019873,0.002212,1.000000,1.000000,0.903986,0.042503,0.003792,1.000000
+emb_04,34,Create a standard operating procedure (SOP) for onboarding new freelance writers.,1.000000,0.976963,0.005514,0.000625,1.000000,1.000000,0.948906,0.012591,0.001072,1.000000
+emb_04,35,Write a comprehensive prompt to get an AI to act as a rigorous technical interviewer.,0.000000,0.915527,0.027925,0.002285,1.000000,0.662050,0.863015,0.040447,0.002629,0.520000
+emb_04,36,Develop a workout plan for a beginner training for a 5k with bad knees.,1.000000,0.924396,0.011355,0.001652,1.000000,0.985645,0.835199,0.026864,0.002759,1.000000
+emb_04,37,Outline a five-slide pitch deck for a pre-seed AI health-tech startup.,1.000000,0.939577,0.019410,0.002527,1.000000,0.989066,0.881888,0.038537,0.003600,1.000000
+emb_04,38,Write a bash script that backs up a PostgreSQL database and uploads it to an S3 bucket daily.,1.000000,0.863928,0.020574,0.001988,1.000000,1.000000,0.727622,0.048899,0.003409,1.000000
+emb_04,39,Create a template for a weekly one-on-one meeting agenda between a manager and a direct report.,0.000000,0.892486,0.042569,0.003078,1.000000,0.792219,0.876878,0.042310,0.002667,0.440000
+emb_04,40,Generate a list of 20 creative name ideas for a plant-based dog food brand.,1.000000,0.941659,0.026291,0.002613,1.000000,1.000000,0.876961,0.059537,0.004479,1.000000
+emb_06,1,"I'm having trouble getting my team to adopt the new CRM software, looking for change management tips.",1.000000,0.952125,0.009755,0.001089,1.000000,1.000000,0.900845,0.021354,0.001867,1.000000
+emb_06,2,What's the best way to gently tell a client their budget is completely unrealistic?,1.000000,0.954135,0.019771,0.002128,1.000000,1.000000,0.906839,0.042256,0.003648,1.000000
+emb_06,3,Our churn rate spiked last month and I need a framework to investigate why.,1.000000,0.974458,0.011541,0.001459,1.000000,1.000000,0.947162,0.024564,0.002500,1.000000
+emb_06,4,Looking for ways to improve employee retention without just throwing money at the problem.,1.000000,0.934221,0.023062,0.002682,1.000000,1.000000,0.869466,0.049174,0.004598,1.000000
+emb_06,5,I need help mediating a conflict between two senior engineers who strongly disagree on the system architecture.,1.000000,0.953336,0.024655,0.002349,1.000000,1.000000,0.899847,0.056061,0.004027,1.000000
+emb_06,6,"How can I pitch a high-risk, high-reward marketing campaign to a conservative board of directors?",1.000000,0.983116,0.003843,0.000432,1.000000,1.000000,0.961327,0.009003,0.000741,1.000000
+emb_06,7,"My startup is running out of runway, what are the immediate steps I should take?",1.000000,0.927457,0.013083,0.001717,1.000000,1.000000,0.843160,0.031115,0.002944,1.000000
+emb_06,8,"I want to transition from a technical contributor to an engineering manager, what skills am I missing?",1.000000,0.961409,0.009006,0.000988,1.000000,0.996969,0.914078,0.024129,0.002276,1.000000
+emb_06,9,We need to re-engage dormant users who haven't logged in for over six months.,0.459069,0.900927,0.043198,0.003254,1.000000,0.951382,0.772124,0.084707,0.005424,0.960000
+emb_06,10,Help me figure out why our recent product launch didn't generate the buzz we expected.,1.000000,0.972351,0.009532,0.001149,1.000000,1.000000,0.938688,0.021896,0.001969,1.000000
+emb_06,11,Is it legal for my landlord to keep my deposit for normal wear and tear in New York?,0.000000,0.804400,0.081213,0.005932,1.000000,0.900727,0.750711,0.059587,0.002488,0.880000
+emb_06,12,"My React app is super laggy on mobile, what am I doing wrong?",1.000000,0.927675,0.024996,0.002783,1.000000,0.996081,0.848450,0.057179,0.004701,1.000000
+emb_06,13,Can someone explain Docker to me like I'm 5?,1.000000,0.907395,0.029926,0.003975,1.000000,0.985548,0.826219,0.061430,0.006462,1.000000
+emb_06,14,"I totally bombed my interview, how do I write a follow-up email that doesn't sound desperate?",1.000000,0.962701,0.009798,0.001303,1.000000,1.000000,0.924649,0.020608,0.002234,1.000000
+emb_06,15,Why does my Wi-Fi keep dropping only when I'm on Zoom calls?,1.000000,0.964862,0.009748,0.000956,1.000000,1.000000,0.911770,0.025903,0.001638,1.000000
+emb_06,16,Is there a quick way to clean up this messy Excel file without doing it manually?,1.000000,0.929459,0.017982,0.002305,1.000000,0.984515,0.859047,0.037984,0.003910,1.000000
+emb_06,17,What happens if I accidentally put regular gas in a premium car?,0.000000,0.861926,0.083553,0.005630,1.000000,0.000000,0.834225,0.053453,0.002422,1.000000
+emb_06,18,"I think my coworker is stealing my ideas, how do I bring this up to HR?",1.000000,0.930626,0.019316,0.002580,1.000000,1.000000,0.858006,0.042883,0.004423,1.000000
+emb_06,19,How do I fix a leaky faucet in my kitchen without calling a plumber?,0.000000,0.879147,0.079147,0.004763,1.000000,0.454139,0.927643,0.021357,0.001003,1.000000
+emb_06,20,"My dog keeps eating grass and throwing up, should I be worried?",0.000000,0.839895,0.086348,0.005407,1.000000,0.000000,0.834536,0.044317,0.002210,1.000000
+emb_06,21,Configuring BGP routing policies for multi-homed AS with unequal bandwidth links.,1.000000,0.976300,0.006536,0.000751,1.000000,1.000000,0.942023,0.016571,0.001288,1.000000
+emb_06,22,Optimizing garbage collection pauses in Java 17 using ZGC for low-latency trading applications.,0.000000,0.893635,0.068936,0.004957,1.000000,0.000000,0.912053,0.022147,0.001213,1.000000
+emb_06,23,Implementing a custom loss function in PyTorch for highly imbalanced multi-class image segmentation.,0.227670,0.885757,0.056200,0.004247,1.000000,0.774162,0.797377,0.079741,0.003774,0.920000
+emb_06,24,Troubleshooting 502 Bad Gateway errors in Kubernetes NGINX Ingress Controller behind an AWS ALB.,1.000000,0.935181,0.012735,0.001339,1.000000,1.000000,0.863296,0.029094,0.002295,1.000000
+emb_06,25,Calculating the aerodynamic drag coefficient using OpenFOAM for a simplified Formula SAE car.,0.227670,0.901191,0.054440,0.004191,1.000000,0.700256,0.893724,0.037723,0.001740,1.000000
+emb_06,26,Resolving dependency conflicts between React 18 concurrent mode and legacy Redux middleware.,1.000000,0.977104,0.009331,0.001061,1.000000,1.000000,0.946188,0.022646,0.001819,1.000000
+emb_06,27,Using WebGL shaders to implement physically based rendering (PBR) materials.,0.227670,0.895282,0.060737,0.004092,1.000000,0.674629,0.848071,0.036195,0.002092,1.000000
+emb_06,28,Designing a microstrip patch antenna for 2.4 GHz using HFSS.,1.000000,0.986333,0.004373,0.000539,1.000000,1.000000,0.964116,0.011748,0.000924,1.000000
+emb_06,29,Mitigating SSRF vulnerabilities in a Node.js microservice handling user-provided webhooks.,0.000000,0.902967,0.061289,0.004272,1.000000,0.941919,0.890245,0.016673,0.000682,0.880000
+emb_06,30,Configuring a reverse proxy to handle WebSocket connections with mutual TLS authentication.,1.000000,0.925675,0.023492,0.002557,1.000000,0.996551,0.825316,0.066241,0.004524,1.000000
+emb_06,31,Write a python script to scrape product titles and prices from a Shopify store.,0.000000,0.889919,0.048958,0.004450,1.000000,0.324437,0.914003,0.035583,0.002138,0.800000
+emb_06,32,Draft a cold outreach LinkedIn message for a SaaS product targeting HR directors.,1.000000,0.970482,0.011838,0.001244,1.000000,1.000000,0.940055,0.024819,0.002133,1.000000
+emb_06,33,Generate a 30-day social media content calendar for a local coffee shop.,1.000000,0.955085,0.016033,0.001939,1.000000,1.000000,0.910338,0.033580,0.003323,1.000000
+emb_06,34,Create a standard operating procedure (SOP) for onboarding new freelance writers.,1.000000,0.964924,0.004414,0.000513,1.000000,1.000000,0.924564,0.009907,0.000879,1.000000
+emb_06,35,Write a comprehensive prompt to get an AI to act as a rigorous technical interviewer.,0.000000,0.894043,0.063472,0.005118,1.000000,0.430104,0.909090,0.032553,0.002250,0.960000
+emb_06,36,Develop a workout plan for a beginner training for a 5k with bad knees.,1.000000,0.944870,0.014973,0.001688,1.000000,0.992036,0.881022,0.041315,0.003061,1.000000
+emb_06,37,Outline a five-slide pitch deck for a pre-seed AI health-tech startup.,1.000000,0.952898,0.019395,0.002483,1.000000,1.000000,0.907087,0.040190,0.004257,1.000000
+emb_06,38,Write a bash script that backs up a PostgreSQL database and uploads it to an S3 bucket daily.,1.000000,0.875352,0.026261,0.002575,1.000000,1.000000,0.749139,0.061756,0.004415,1.000000
+emb_06,39,Create a template for a weekly one-on-one meeting agenda between a manager and a direct report.,0.000000,0.872867,0.042448,0.003785,1.000000,0.472610,0.887895,0.037465,0.002774,0.680000
+emb_06,40,Generate a list of 20 creative name ideas for a plant-based dog food brand.,1.000000,0.943143,0.019588,0.002213,1.000000,1.000000,0.880267,0.044198,0.003794,1.000000
+emb_02,1,"I'm having trouble getting my team to adopt the new CRM software, looking for change management tips.",0.000000,0.747146,0.120602,0.007246,1.000000,0.000000,0.761089,0.106025,0.003507,1.000000
+emb_02,2,What's the best way to gently tell a client their budget is completely unrealistic?,0.998106,0.970154,0.007180,0.000670,1.000000,0.971273,0.913341,0.021705,0.001171,1.000000
+emb_02,3,Our churn rate spiked last month and I need a framework to investigate why.,0.958455,0.987108,0.003241,0.000304,1.000000,0.970912,0.962849,0.008919,0.000464,1.000000
+emb_02,4,Looking for ways to improve employee retention without just throwing money at the problem.,0.929462,0.991536,0.003679,0.000316,1.000000,0.974202,0.970979,0.011566,0.000481,1.000000
+emb_02,5,I need help mediating a conflict between two senior engineers who strongly disagree on the system architecture.,0.000000,0.806267,0.111737,0.007892,1.000000,0.000000,0.814945,0.100449,0.003380,1.000000
+emb_02,6,"How can I pitch a high-risk, high-reward marketing campaign to a conservative board of directors?",0.980222,0.989228,0.003375,0.000283,1.000000,0.998776,0.966287,0.010811,0.000493,1.000000
+emb_02,7,"My startup is running out of runway, what are the immediate steps I should take?",0.991927,0.992421,0.003014,0.000275,1.000000,0.998498,0.981929,0.006668,0.000437,1.000000
+emb_02,8,"I want to transition from a technical contributor to an engineering manager, what skills am I missing?",0.945563,0.989841,0.003416,0.000329,1.000000,0.983265,0.970860,0.009045,0.000584,1.000000
+emb_02,9,We need to re-engage dormant users who haven't logged in for over six months.,0.990749,0.972116,0.007175,0.000846,1.000000,0.990064,0.931022,0.017590,0.001458,1.000000
+emb_02,10,Help me figure out why our recent product launch didn't generate the buzz we expected.,0.965634,0.990786,0.003796,0.000332,1.000000,0.994768,0.975233,0.009701,0.000529,1.000000
+emb_02,11,Is it legal for my landlord to keep my deposit for normal wear and tear in New York?,0.994105,0.982076,0.006824,0.000672,1.000000,0.998547,0.940855,0.023226,0.001212,1.000000
+emb_02,12,"My React app is super laggy on mobile, what am I doing wrong?",0.981433,0.990724,0.003007,0.000318,1.000000,0.976311,0.975154,0.007785,0.000382,1.000000
+emb_02,13,Can someone explain Docker to me like I'm 5?,0.988540,0.987540,0.004449,0.000456,1.000000,0.995011,0.963951,0.013662,0.000787,1.000000
+emb_02,14,"I totally bombed my interview, how do I write a follow-up email that doesn't sound desperate?",0.941237,0.989215,0.002162,0.000208,1.000000,0.960427,0.971895,0.006708,0.000446,1.000000
+emb_02,15,Why does my Wi-Fi keep dropping only when I'm on Zoom calls?,0.000000,0.774058,0.098519,0.005986,1.000000,0.301030,0.797446,0.088717,0.002645,1.000000
+emb_02,16,Is there a quick way to clean up this messy Excel file without doing it manually?,0.000000,0.953907,0.019380,0.001716,1.000000,0.000000,0.929944,0.022268,0.001251,1.000000
+emb_02,17,What happens if I accidentally put regular gas in a premium car?,0.979588,0.985238,0.004300,0.000394,1.000000,0.996361,0.960900,0.011539,0.000575,1.000000
+emb_02,18,"I think my coworker is stealing my ideas, how do I bring this up to HR?",0.988668,0.989534,0.003571,0.000366,1.000000,0.936722,0.969982,0.010889,0.000661,1.000000
+emb_02,19,How do I fix a leaky faucet in my kitchen without calling a plumber?,0.938352,0.994037,0.001675,0.000163,1.000000,0.989379,0.980696,0.006199,0.000363,1.000000
+emb_02,20,"My dog keeps eating grass and throwing up, should I be worried?",0.982526,0.450252,1.173186,0.031062,0.600000,0.982921,0.375783,1.570188,0.017029,0.600000
+emb_02,21,Configuring BGP routing policies for multi-homed AS with unequal bandwidth links.,0.000000,0.509298,0.356089,0.007160,1.000000,0.000000,0.520408,0.337644,0.003468,1.000000
+emb_02,22,Optimizing garbage collection pauses in Java 17 using ZGC for low-latency trading applications.,0.996080,0.986115,0.004489,0.000435,1.000000,0.998781,0.965249,0.010500,0.000605,1.000000
+emb_02,23,Implementing a custom loss function in PyTorch for highly imbalanced multi-class image segmentation.,0.000000,0.983564,0.006077,0.000566,1.000000,0.000000,0.952008,0.015895,0.000886,1.000000
+emb_02,24,Troubleshooting 502 Bad Gateway errors in Kubernetes NGINX Ingress Controller behind an AWS ALB.,0.983212,0.987608,0.002265,0.000251,1.000000,0.996466,0.967068,0.006892,0.000463,1.000000
+emb_02,25,Calculating the aerodynamic drag coefficient using OpenFOAM for a simplified Formula SAE car.,0.996448,0.991585,0.003178,0.000274,1.000000,0.986128,0.975860,0.008664,0.000454,1.000000
+emb_02,26,Resolving dependency conflicts between React 18 concurrent mode and legacy Redux middleware.,0.965550,0.981801,0.004304,0.000445,1.000000,0.997622,0.942045,0.015011,0.000716,1.000000
+emb_02,27,Using WebGL shaders to implement physically based rendering (PBR) materials.,0.000000,0.884029,0.055481,0.004876,1.000000,0.000000,0.874268,0.056481,0.002504,1.000000
+emb_02,28,Designing a microstrip patch antenna for 2.4 GHz using HFSS.,0.981538,0.989238,0.002761,0.000271,1.000000,0.983908,0.969438,0.009169,0.000500,1.000000
+emb_02,29,Mitigating SSRF vulnerabilities in a Node.js microservice handling user-provided webhooks.,0.964079,0.983764,0.004305,0.000360,1.000000,0.975438,0.952975,0.010358,0.000483,1.000000
+emb_02,30,Configuring a reverse proxy to handle WebSocket connections with mutual TLS authentication.,0.000000,0.904936,0.052409,0.004447,1.000000,0.000000,0.884075,0.052777,0.002306,1.000000
+emb_02,31,Write a python script to scrape product titles and prices from a Shopify store.,0.000000,0.883021,0.048922,0.004444,1.000000,0.000000,0.878821,0.058000,0.002270,1.000000
+emb_02,32,Draft a cold outreach LinkedIn message for a SaaS product targeting HR directors.,0.000000,0.899494,0.070876,0.004999,1.000000,0.000000,0.898711,0.058532,0.001988,1.000000
+emb_02,33,Generate a 30-day social media content calendar for a local coffee shop.,0.990448,0.991478,0.002656,0.000272,1.000000,0.998522,0.975510,0.006626,0.000445,1.000000
+emb_02,34,Create a standard operating procedure (SOP) for onboarding new freelance writers.,0.000000,0.887993,0.054082,0.004803,1.000000,0.000000,0.912271,0.047262,0.002210,1.000000
+emb_02,35,Write a comprehensive prompt to get an AI to act as a rigorous technical interviewer.,0.963935,0.990347,0.003086,0.000309,1.000000,0.991314,0.966850,0.008795,0.000567,1.000000
+emb_02,36,Develop a workout plan for a beginner training for a 5k with bad knees.,0.000000,0.878827,0.058067,0.004547,1.000000,0.000000,0.875495,0.064503,0.002358,1.000000
+emb_02,37,Outline a five-slide pitch deck for a pre-seed AI health-tech startup.,0.000000,0.877809,0.056107,0.004740,1.000000,0.000000,0.876612,0.040861,0.002184,1.000000
+emb_02,38,Write a bash script that backs up a PostgreSQL database and uploads it to an S3 bucket daily.,0.294019,0.720897,0.132445,0.008152,1.000000,0.346874,0.733028,0.128224,0.004396,1.000000
+emb_02,39,Create a template for a weekly one-on-one meeting agenda between a manager and a direct report.,0.278943,0.989651,0.003730,0.000309,1.000000,0.405408,0.976831,0.010491,0.000460,1.000000
+emb_02,40,Generate a list of 20 creative name ideas for a plant-based dog food brand.,0.000000,0.881814,0.051569,0.004407,1.000000,0.000000,0.862538,0.050890,0.002025,1.000000

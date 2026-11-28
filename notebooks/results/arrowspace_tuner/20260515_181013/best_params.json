@@ -1,0 +1,20 @@
+{
+  "trial": 7,
+  "score": 1.950065382946699,
+  "params": {
+    "k": 30,
+    "eps": 1.9915820614814521,
+    "tau": 0.5985664398984631
+  },
+  "user_attrs": {
+    "fiedler": 0.61731655,
+    "mrr_proxy": 2.643761,
+    "n_probe": 50,
+    "n_sample": 5000,
+    "tau": 0.598566,
+    "var_lambda": 0.03333469
+  },
+  "timestamp": "20260515_181013",
+  "study_name": "arrowspace_tuner",
+  "n_trials": 15
+}

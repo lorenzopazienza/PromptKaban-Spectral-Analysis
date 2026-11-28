@@ -1,0 +1,28 @@
+services:
+  arro-server:
+    build:
+      context: .
+      dockerfile: Containerfile
+      args:
+        # Set INSTALL_NLP=0 to skip the sentence-transformers + torch stack.
+        # /api/prompts/nl_search returns 503 in that mode, but /search,
+        # /audit, and the dataset routes still work.
+        INSTALL_NLP: "${INSTALL_NLP:-1}"
+    image: arro-server:dev
+    container_name: arro-docker
+    ports:
+      - "${HOST_PORT:-8000}:8000"
+    environment:
+      ARRO_SERVER_DATA_ROOTS: "${ARRO_SERVER_DATA_ROOTS:-main=/data}"
+      ARRO_SERVER_CORS_ORIGINS: "${ARRO_SERVER_CORS_ORIGINS:-*}"
+      ARRO_SERVER_DEFAULT_WINDOW: "100"
+      ARRO_SERVER_MAX_WINDOW: "${ARRO_SERVER_MAX_WINDOW:-25000}"
+      ARRO_SERVER_SERVE_FRONTEND: "true"
+      ARRO_SERVER_FRONTEND_DIR: "/app/frontend"
+      ARRO_SERVER_PROMPT_DATA_DIR: "/app/data"
+      ARRO_SERVER_EMB_DIM: "256"
+      HF_HOME: "/app/.cache/huggingface"
+
+volumes:
+  arro-empty-data:
+  arro-hf-cache:
