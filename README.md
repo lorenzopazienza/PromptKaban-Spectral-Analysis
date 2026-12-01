@@ -4,6 +4,8 @@ Semantic search over a corpus of 20,000 AI prompts that blends cosine similarity
 
 Group project, Artificial Intelligence Techniques (Prof. Alessio Martino), Luiss Guido Carli University, Rome, academic year 2025/2026, on a case provided by the partner company LEAF. The full write-up is in [`report/technical_report.pdf`](report/technical_report.pdf) ([Markdown version](report/report.md)).
 
+**Team:** Tommaso Moriondo, Lorenzo Pazienza, and Eleonora Raimondo
+
 ## What it does
 
 - Embeds prompts with [nomic-embed-text-v1.5](https://huggingface.co/nomic-ai/nomic-embed-text-v1.5) and stores them as Zarr v3 arrays.
